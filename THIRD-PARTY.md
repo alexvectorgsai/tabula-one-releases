@@ -23,7 +23,7 @@ Linux-образов и контрольные суммы находятся в 
 PostgreSQL и LiveKit. Garage использует AGPL. Для FFmpeg, Poppler и других
 системных компонентов применяются лицензии соответствующих пакетов.
 
-Откройте Assets [официального выпуска](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.05.1).
+Откройте Assets [официального выпуска](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.05.2).
 Пять файлов `tabula-one-component-sources-2026.10.24.3-part-01.tar.gz` …
 `part-05.tar.gz` содержат соответствующие исходники и рецепты сборки.
 Каждая часть представляет собой самостоятельный tar.gz. В файле `SOURCES.json`

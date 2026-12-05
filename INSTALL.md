@@ -1,6 +1,6 @@
 # Установка готового серверного комплекта Tabula One
 
-Ревизия 2026.12.05.1 · v0.2.74 · Linux x86_64. На сервере нужны Docker и Compose. Учитель и ученики входят в браузере.
+Ревизия 2026.12.05.2 · v0.2.75 · Linux x86_64. На сервере нужны Docker и Compose. Учитель и ученики входят в браузере.
 
 [Файлы установщика](#release-files) · [Руководство администратора](ADMIN-README-RU.md) · [Лицензия MIT](LICENSE)
 
@@ -24,18 +24,18 @@
 
 Для установки нужны два файла этого выпуска:
 
-- `tabula-one-server-v0.2.74-bundle.1.tar.gz` — полный установщик Linux x86_64.
-- `tabula-one-server-v0.2.74-bundle.1.tar.gz.sha256` — контрольная сумма установщика.
+- `tabula-one-server-v0.2.75-bundle.2.tar.gz` — полный установщик Linux x86_64.
+- `tabula-one-server-v0.2.75-bundle.2.tar.gz.sha256` — контрольная сумма установщика.
 
-На странице загрузки выберите версию и скачайте оба файла. В установочном репозитории откройте [выпуск v0.2.74 на GitHub](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.05.1) и раскройте **Assets**. Если вы получили папку с файлами выпуска, архив и контрольная сумма уже лежат рядом с HTML-инструкцией. Передайте оба файла на Linux-сервер, например через SCP или SFTP.
+На странице загрузки выберите версию и скачайте оба файла. В установочном репозитории откройте [выпуск v0.2.75 на GitHub](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.05.2) и раскройте **Assets**. Если вы получили папку с файлами выпуска, архив и контрольная сумма уже лежат рядом с HTML-инструкцией. Передайте оба файла на Linux-сервер, например через SCP или SFTP.
 
 В папке с полученными файлами:
 
 ```bash
-sha256sum --check tabula-one-server-v0.2.74-bundle.1.tar.gz.sha256
-mkdir tabula-one-bundle-20261205-r1
-tar --no-same-owner -xzf tabula-one-server-v0.2.74-bundle.1.tar.gz -C tabula-one-bundle-20261205-r1
-cd tabula-one-bundle-20261205-r1
+sha256sum --check tabula-one-server-v0.2.75-bundle.2.tar.gz.sha256
+mkdir tabula-one-bundle-20261205-r2
+tar --no-same-owner -xzf tabula-one-server-v0.2.75-bundle.2.tar.gz -C tabula-one-bundle-20261205-r2
+cd tabula-one-bundle-20261205-r2
 ./tabula load
 ```
 
