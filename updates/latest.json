@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "product": "tabula-one-server",
+    "protocol": 1,
+    "platform": "linux/amd64",
+    "revision": "2026.12.05.1",
+    "sourceCommit": "7f4da0d87ea3c336853176c13bf45a2747d0f4b4",
+    "sourceRelease": "v0.2.74",
+    "sourceArchiveSha256": "a1263d7da9e1dd8f4d2030984a39e6c2bd37cfa23e18a130cfd5fad922f2ed24",
+    "publishedAt": "2026-12-05T08:33:14.498Z",
+    "notes": "Первый открытый выпуск под MIT. Для первой установки и перехода с закрытой бета-версии требуется полный комплект. Сохраните данные по инструкции UPDATE.md.",
+    "compatibility": {
+      "fingerprint": "401393739e5f101913f6718088c10c9da5022957f8cd8c4524fd936887247a39",
+      "migrations": "e9e45c345e68bffddaa5467c7c63ef74c87e081c57a77d7917d9ca7af8409587",
+      "migrationCount": 59,
+      "rollbackSafe": true,
+      "legacyBases": []
+    },
+    "payload": {
+      "url": "https://tabulaone.uz/api/server-distribution/update/2026.12.05.1/payload.json.gz",
+      "bytes": 9040096,
+      "sha256": "092e1c7dc2016e7dd75ff0eb22f49af320bca808454d1bef78e0f453c8c4596a",
+      "unpackedBytes": 29861127,
+      "fileCount": 819
+    }
+  },
+  "signature": "kvlG1mrfh4tJbzg5weIQ+AMpdKC7tKPrhbRZtrJX8aLnaM5Co+px7BWVMY8FoJM6oXEUK7yxwwn5gKZ5WTBGAQ=="
+}
