@@ -5,18 +5,29 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.05.2",
-    "sourceCommit": "f7725e6fb158704e04d366446902fe4205a83c1f",
-    "sourceRelease": "v0.2.75",
-    "sourceArchiveSha256": "91f951319c9e7202332fae4cf60b8e54914c92ab684fb03fc62ab83a2ce5127f",
-    "publishedAt": "2026-12-05T17:38:15.020Z",
-    "notes": "Исправлена устойчивость повторного подключения учеников, аудиосвязи и воспроизведения материалов. Совместимое обновление для школьного выпуска 2026.12.05.1.",
+    "revision": "2026.12.06.1",
+    "sourceCommit": "82c2d714821405bc066066be16d9d25cddf13165",
+    "sourceRelease": "v0.2.76",
+    "sourceArchiveSha256": "82aadb2d243767ac72bbb6b00b54a05358be62012f3ac79ac606de764d7e75e3",
+    "publishedAt": "2026-12-05T20:21:09.601Z",
+    "notes": "Улучшены переподключение и звук урока, восстановление записи MP4, сохранение заданий, чат и проверка ответов. Обновление для школьных выпусков 2026.12.05.1 и 2026.12.05.2.",
     "compatibility": {
       "fingerprint": "401393739e5f101913f6718088c10c9da5022957f8cd8c4524fd936887247a39",
       "migrations": "e9e45c345e68bffddaa5467c7c63ef74c87e081c57a77d7917d9ca7af8409587",
       "migrationCount": 59,
       "rollbackSafe": true,
       "legacyBases": [
+        {
+          "revision": "2026.12.05.2",
+          "sourceCommit": "f7725e6fb158704e04d366446902fe4205a83c1f",
+          "images": {
+            "app": "sha256:b6f6cf89e611c4daa3d16de6c8bc57f9757ee2a8ad6ce1de39f332e66d5050f6",
+            "public-edge": "sha256:339fa7a02bdd6e3a7d219ec7f555ddfe08e48e9c63047fc6640bb02b6ccc525e",
+            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
+            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
+            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
+          }
+        },
         {
           "revision": "2026.12.05.1",
           "sourceCommit": "7f4da0d87ea3c336853176c13bf45a2747d0f4b4",
@@ -31,12 +42,12 @@
       ]
     },
     "payload": {
-      "url": "https://tabulaone.uz/api/server-distribution/update/2026.12.05.2/payload.json.gz",
-      "bytes": 9044798,
-      "sha256": "0051558997ac27b27461c26eab560ae33350fb595b050d12ec7505fd50e39a84",
-      "unpackedBytes": 29875927,
+      "url": "https://tabulaone.uz/api/server-distribution/update/2026.12.06.1/payload.json.gz",
+      "bytes": 9036407,
+      "sha256": "357039e7a989be78adfa06ea8ac0db833afef44a254bc3f57ab23cbd4f6bc07b",
+      "unpackedBytes": 29844906,
       "fileCount": 819
     }
   },
-  "signature": "VGwd+x6Z3Y6Un399TOtWq6Uoy2AHwpMBIEn6No3036Q1LCX0wY1wXq6SQl1RXYa3nwUO2c/7cydp46/GmuY2BA=="
+  "signature": "vZzCyFcHeiWW7haJjBaxFxsd5j1e82obD4jXaPVoWDw5ulaI/cWP+LbEgyq4gvKImq+zO7deaYC7L3+4pubFCQ=="
 }
