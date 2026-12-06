@@ -5,26 +5,26 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.06.2",
-    "sourceCommit": "b7ccc8cfb832eb02a90791ce9fc06655bbdab956",
+    "revision": "2026.12.06.3",
+    "sourceCommit": "e8f5b9879413e1f471addb302a3181194c0aff75",
     "sourceRelease": "v0.2.77",
-    "sourceArchiveSha256": "8e399e1d056d9a22f3c89d53bdb4e27fe68f10a2bbbaac4e081aff4e3fd00f05",
-    "publishedAt": "2026-12-06T15:21:12.576Z",
-    "notes": "Версия 0.2.77 содержит новые зависимости и миграцию базы. Для перехода со старой версии используйте полный установщик, внешнюю резервную копию и инструкцию UPDATE.md.",
+    "sourceArchiveSha256": "8de4366b52f4ce7e413a2d8f78720118a2e2008c391b573b06d18fd53a58ba00",
+    "publishedAt": "2026-12-06T17:53:40.501Z",
+    "notes": "Tabula One v0.2.77. В комплект входят руководство пользователя и техническая инструкция. Для установки этой ревизии скачайте полный комплект и следуйте INSTALL.md или UPDATE.md.",
     "compatibility": {
-      "fingerprint": "458e86beb470edfc557546db3157cba45afe3ee05aca80d1781f0b27bb49a6be",
+      "fingerprint": "35bafe8382cfc5c060e990ef767b20e69f21d3b5f42a83a67c769b4e53eaaf74",
       "migrations": "8edc1105458913d5051aba3364bfcdaffcf1271055976314d63120971bfab126",
       "migrationCount": 60,
       "rollbackSafe": true,
       "legacyBases": []
     },
     "payload": {
-      "url": "https://tabulaone.uz/api/server-distribution/update/2026.12.06.2/payload.json.gz",
-      "bytes": 10074358,
-      "sha256": "b24a460c32141c2a7f12b09d6c916b738ed657aff95720451ff54a7134cf9f84",
-      "unpackedBytes": 35081898,
-      "fileCount": 832
+      "url": "https://tabulaone.uz/api/server-distribution/update/2026.12.06.3/payload.json.gz",
+      "bytes": 11521755,
+      "sha256": "923490aef63c6affe9c9a9dcb24d7902de33e2eb7b9da4fc4a268fc98f8b9be0",
+      "unpackedBytes": 37785259,
+      "fileCount": 834
     }
   },
-  "signature": "Y2BbmV1Gn7fD1uy2WIJ403S4V7eekEg5nFWapkeLoIqYbQf6MTthMpcSpi2O6xSn80v5dEGzdhGWAdIhws0OBQ=="
+  "signature": "7GD8jTpfByWbgrm2nY0ACf3pjEz67rfY7Zu3wjWF6VJfdIlnC1aLNQ93WBnkG8ioz9o0eN3EynztV7tkyKKzCA=="
 }
