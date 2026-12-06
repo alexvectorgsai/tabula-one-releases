@@ -5,26 +5,26 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.06.3",
-    "sourceCommit": "e8f5b9879413e1f471addb302a3181194c0aff75",
+    "revision": "2026.12.06.4",
+    "sourceCommit": "a5d53025cabe3a32289c2130657e349bfa560b64",
     "sourceRelease": "v0.2.77",
-    "sourceArchiveSha256": "8de4366b52f4ce7e413a2d8f78720118a2e2008c391b573b06d18fd53a58ba00",
-    "publishedAt": "2026-12-06T17:53:40.501Z",
-    "notes": "Tabula One v0.2.77. В комплект входят руководство пользователя и техническая инструкция. Для установки этой ревизии скачайте полный комплект и следуйте INSTALL.md или UPDATE.md.",
+    "sourceArchiveSha256": "6dd0e46a72c8fc48506fe467a6950debf6fddd17f1e11566ba5fcc2881852d78",
+    "publishedAt": "2026-12-06T19:28:36.834Z",
+    "notes": "Tabula One v0.2.77. Подписанный канал обновлений расположен в публичных выпусках GitHub. Для перехода со старого канала используйте полный комплект и инструкцию UPDATE.md.",
     "compatibility": {
-      "fingerprint": "35bafe8382cfc5c060e990ef767b20e69f21d3b5f42a83a67c769b4e53eaaf74",
+      "fingerprint": "5efac900c50a2055b725761becf541a163141dda7107f4946d57baaa7e28e3d5",
       "migrations": "8edc1105458913d5051aba3364bfcdaffcf1271055976314d63120971bfab126",
       "migrationCount": 60,
       "rollbackSafe": true,
       "legacyBases": []
     },
     "payload": {
-      "url": "https://tabulaone.uz/api/server-distribution/update/2026.12.06.3/payload.json.gz",
-      "bytes": 11521755,
-      "sha256": "923490aef63c6affe9c9a9dcb24d7902de33e2eb7b9da4fc4a268fc98f8b9be0",
-      "unpackedBytes": 37785259,
+      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-update-2026.12.06.4.json.gz",
+      "bytes": 11524456,
+      "sha256": "119bedfe03d1f5ae118e8845a0d6e852d42aa809cabbe470f31837b65b6ffcba",
+      "unpackedBytes": 37796163,
       "fileCount": 834
     }
   },
-  "signature": "7GD8jTpfByWbgrm2nY0ACf3pjEz67rfY7Zu3wjWF6VJfdIlnC1aLNQ93WBnkG8ioz9o0eN3EynztV7tkyKKzCA=="
+  "signature": "wd0+qOYoUvOtZxqSEW/7GvttBfrn0TvJTNJaVnKM0oNIoE2r64Fh5cHDJt9yBO09M3WeEjzZrdgwOYOWZVuwCA=="
 }

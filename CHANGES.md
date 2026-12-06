@@ -1,9 +1,5 @@
 # Изменения в Tabula One v0.2.77
 
-Ревизия 2026.12.06.3 объединяет страницы загрузки и новые руководства для преподавателя, ученика и администратора. На сайте пункт «Установка» открывает полный комплект и ссылки на оба PDF. Версия приложения v0.2.77 указана в метаданных рабочих пакетов.
+Ревизия 2026.12.06.4 переводит школьные обновления на [публичные выпуски GitHub](https://github.com/alexvectorgsai/tabula-one-releases/releases). Установка проверяет подпись Ed25519 и контрольную сумму пакета. Для перехода со старого канала установите полный комплект по [инструкции](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/UPDATE.md). В этой ревизии сохранены 60 миграций базы данных.
 
-- [Руководство пользователя (PDF)](Tabula-One-Guide-RU.pdf)
-- [Техническая инструкция (PDF)](Tabula-One-Install-RU.pdf)
-- [Инструкция по обновлению и возврату](UPDATE.md)
-
-Полный комплект содержит серверное приложение, веб-интерфейс, пять Linux-образов, средства настройки и документацию. В этой ревизии сохранены 60 миграций базы данных. [Файлы выпуска](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.3) · [История выпусков](https://github.com/alexvectorgsai/tabula-one-releases/releases).
+[Пошаговая установка](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/INSTALL.md) · [Почта через Resend](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/INSTALL.md#resend) · [Руководство пользователя (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/Tabula-One-Guide-RU.pdf) · [Техническая инструкция (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/Tabula-One-Install-RU.pdf).
