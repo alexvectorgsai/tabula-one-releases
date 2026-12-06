@@ -9,7 +9,7 @@
     "sourceCommit": "b7ccc8cfb832eb02a90791ce9fc06655bbdab956",
     "sourceRelease": "v0.2.77",
     "sourceArchiveSha256": "8e399e1d056d9a22f3c89d53bdb4e27fe68f10a2bbbaac4e081aff4e3fd00f05",
-    "publishedAt": "2026-12-06T14:25:50.533Z",
+    "publishedAt": "2026-12-06T15:21:12.576Z",
     "notes": "Версия 0.2.77 содержит новые зависимости и миграцию базы. Для перехода со старой версии используйте полный установщик, внешнюю резервную копию и инструкцию UPDATE.md.",
     "compatibility": {
       "fingerprint": "458e86beb470edfc557546db3157cba45afe3ee05aca80d1781f0b27bb49a6be",
@@ -20,11 +20,11 @@
     },
     "payload": {
       "url": "https://tabulaone.uz/api/server-distribution/update/2026.12.06.2/payload.json.gz",
-      "bytes": 10071402,
-      "sha256": "70c992909b10a1a3d7facfc7aecb9a94ffa57a6182e6a79278467d41165b6d86",
-      "unpackedBytes": 35074618,
+      "bytes": 10074358,
+      "sha256": "b24a460c32141c2a7f12b09d6c916b738ed657aff95720451ff54a7134cf9f84",
+      "unpackedBytes": 35081898,
       "fileCount": 832
     }
   },
-  "signature": "oUOjSBShOs2yT/XIi5VeK5Yz21O/t0IZK7JvdSLGP/RZsYoZPepvkhy2XJ9jx97WbgfjVXqzhXpOP4KQRXt8CA=="
+  "signature": "Y2BbmV1Gn7fD1uy2WIJ403S4V7eekEg5nFWapkeLoIqYbQf6MTthMpcSpi2O6xSn80v5dEGzdhGWAdIhws0OBQ=="
 }
