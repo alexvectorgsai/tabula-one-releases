@@ -1,5 +1,5 @@
-# Изменения в Tabula One v0.2.77
+# Изменения в Tabula One v0.2.78
 
-Ревизия 2026.12.06.4 переводит школьные обновления на [публичные выпуски GitHub](https://github.com/alexvectorgsai/tabula-one-releases/releases). Установка проверяет подпись Ed25519 и контрольную сумму пакета. Для перехода со старого канала установите полный комплект по [инструкции](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/UPDATE.md). В этой ревизии сохранены 60 миграций базы данных.
+Сборка 2026.12.07.1. При добавлении или смене PDF запись продолжает идти. Переключение между материалами, доской и экраном сохраняет текущую запись и её паузу. Завершить запись можно кнопкой в комнате или завершением урока.
 
-[Пошаговая установка](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/INSTALL.md) · [Почта через Resend](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/INSTALL.md#resend) · [Руководство пользователя (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/Tabula-One-Guide-RU.pdf) · [Техническая инструкция (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/Tabula-One-Install-RU.pdf).
+Установка сборки 2026.12.06.4 обновляется через обычную [проверку обновлений](UPDATE.md#updates). Более ранним установкам с прежним каналом нужен [полный комплект](UPDATE.md#full-bundle). В выпуске 60 миграций базы данных.
