@@ -5,12 +5,12 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.07.1",
-    "sourceCommit": "0c4526a3209eb82d67c6a5f116526b069528fb1f",
-    "sourceRelease": "v0.2.78",
-    "sourceArchiveSha256": "1c670266d47f5887f0a657d79d686d04aa25022b413f242f2ffbf960d18f93f3",
-    "publishedAt": "2026-12-07T16:35:06.598Z",
-    "notes": "Tabula One v0.2.78. Запись урока продолжается при добавлении и смене материалов. Для ревизии 2026.12.06.4 доступно подписанное обновление.",
+    "revision": "2026.12.07.2",
+    "sourceCommit": "41b6cc5a0a59fae8e4abf1f376ce2e3c03d47813",
+    "sourceRelease": "v0.2.79",
+    "sourceArchiveSha256": "5c3c96943d2aed57a49d220aa1eab4bc0cd7c5e80ec17f80812db32d229d4363",
+    "publishedAt": "2026-12-07T18:44:21.273Z",
+    "notes": "Tabula One v0.2.79. Настройки оформления для учебного центра и преподавателя. Для совместимых выпусков доступно подписанное обновление через GitHub.",
     "compatibility": {
       "fingerprint": "5efac900c50a2055b725761becf541a163141dda7107f4946d57baaa7e28e3d5",
       "migrations": "8edc1105458913d5051aba3364bfcdaffcf1271055976314d63120971bfab126",
@@ -27,16 +27,27 @@
             "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
             "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
           }
+        },
+        {
+          "revision": "2026.12.07.1",
+          "sourceCommit": "0c4526a3209eb82d67c6a5f116526b069528fb1f",
+          "images": {
+            "app": "sha256:2ad95cfea09b42735ddb0d15e111d2bbcf0efc5a6a6552a7958bf5322bd78e7c",
+            "public-edge": "sha256:87f6c4d9c5ce91cd8a73a14a4c3cf8c929b53ba2af4a4e61e326c35dd5c25252",
+            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
+            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
+            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
+          }
         }
       ]
     },
     "payload": {
-      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.07.1/tabula-one-update-2026.12.07.1.json.gz",
-      "bytes": 11531255,
-      "sha256": "ba1b0a3a19cc7b4c4c35b25be645e560372f36264acc2d6d50ac3d5b021ffd35",
-      "unpackedBytes": 37816190,
+      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.07.2/tabula-one-update-2026.12.07.2.json.gz",
+      "bytes": 11536819,
+      "sha256": "4adf184edf02133d037ab55f07e0d071d2741f3b20f6675ca93acb31fbe3bbcb",
+      "unpackedBytes": 37839379,
       "fileCount": 834
     }
   },
-  "signature": "D225eSE/Nxuz1rmJuOaAOaPdQchJVlVOL4Y9PX3ji/hpPAqURMjHlnpVeBfBlpLeS/XRGU5Ta3smgO739yyjCA=="
+  "signature": "Ysz1t1ba/kddPThmwi9mUDvb8sjutuvQ8UBX9Lu8iL86pkPsy2rLe2IiE2uC9hMzslTfyW+4PgVXKyRbbbyGBw=="
 }
