@@ -1,22 +1,25 @@
 # Tabula One v0.2.77
 
-Tabula One — онлайн-класс для индивидуальных и групповых занятий. Преподаватель проводит уроки с аудио, видео, доской и PDF. Ученик приходит по приглашению. Частный преподаватель или школа могут установить приложение на собственный сервер Linux x86_64.
+Tabula One — онлайн-класс с видеосвязью, доской и работой в PDF. Частный преподаватель может установить его на своём сервере и приглашать учеников по ссылке. Учебный центр устанавливает тот же комплект и создаёт отдельные кабинеты для преподавателей. Учителям и ученикам для занятий нужен браузер.
 
-## Установка на своём сервере
+**[Пошаговая установка на новом сервере](INSTALL.md#requirements)** · **[Скачать полный установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz)** · **[Скачать его SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz.sha256)**
 
-1. [Прочитайте пошаговую инструкцию по установке](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/INSTALL.md). В ней описаны требования к серверу, DNS, HTTPS и первому запуску.
-2. [Скачайте полный комплект для Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz) и [файл SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz.sha256).
-3. Проверьте архив командой `sha256sum -c tabula-one-server-v0.2.77-bundle.4.tar.gz.sha256` из каталога с обоими файлами, затем выполните шаги установки.
-4. [Настройте письма через Resend](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/INSTALL.md#resend) для приглашений и восстановления доступа.
+## Первая установка
 
-## Руководства
+1. Подготовьте сервер Linux x86_64 с постоянным публичным IPv4, SSH-доступом, Docker Engine и плагином Compose версии 2.24.4 или выше. Понадобятся домен и три DNS-имени для сайта, медиасервера и TURN. В инструкции есть [подготовка чистой Ubuntu Server 24.04](INSTALL.md#ubuntu) и [настройка DNS и портов](INSTALL.md#network).
+2. Скачайте установщик и файл суммы в одну папку на сервере. Оба файла доступны без учётной записи GitHub. Нужный архив называется **`tabula-one-server-v0.2.77-bundle.4.tar.gz`**. Внутри находятся команда `./tabula`, пять готовых образов Docker и инструкции. [Проверка суммы и распаковка в новую папку](INSTALL.md#release-files).
+3. По инструкции [задайте свои домены и адрес сервера](INSTALL.md#configuration), [запустите площадку](INSTALL.md#first-start) и [создайте кабинеты](INSTALL.md#first-lesson). Для частных занятий заведите себе администратора и отдельного преподавателя. Для центра заведите преподавателям персональные кабинеты.
+4. Откройте собственный сайт как преподаватель, начните пробный урок и отправьте ученику ссылку. Почта понадобится для приглашений преподавателей по email и восстановления паролей. Её можно подключить после первого урока. [Настройка почты через Resend](INSTALL.md#resend).
 
-- [Руководство пользователя (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/Tabula-One-Guide-RU.pdf) — работа преподавателя, ученика и администратора.
-- [Техническая инструкция (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/Tabula-One-Install-RU.pdf) — установка, почта, обновления, резервное копирование и восстановление.
-- [Обновление и возврат](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/UPDATE.md) · [Управление установленным сервером](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.06.4/ADMIN-README-RU.md).
+**Как выбрать архив на GitHub.** Зелёная кнопка **Code → Download ZIP** и автоматические **Source code (zip / tar.gz)** внизу страницы выпуска скачивают документацию и файлы публичного репозитория. Для установки используйте указанный выше файл с `bundle.4` в имени. Для разработки отдельно опубликованы [исходники самого приложения](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-source.4.tar.gz).
 
-Школьная установка получает подписанную информацию об обновлениях из этого публичного репозитория. Для работы с каналом GitHub не требуется учётная запись. Инструкции и PDF входят в автономный установочный комплект.
+## Если школа уже работает
 
-## Исходники и файлы выпуска
+Перед изменениями сохраните [согласованную резервную копию](UPDATE.md#backup). Для перехода с ревизии `2026.12.06.3` на `2026.12.06.4` следуйте [переносу в новый полный комплект](UPDATE.md#full-bundle). Он сохраняет ID установки, конфигурацию, кабинеты и материалы. На установленной ревизии `.4` доступна [проверка обновлений через GitHub](UPDATE.md#updates).
 
-[Исходный код v0.2.77](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-source.4.tar.gz) · [Контрольные суммы файлов](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/SHA256SUMS) · [Все файлы ревизии 2026.12.06.4](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4) · [Лицензия MIT](LICENSE).
+## Руководства и файлы выпуска
+
+- [Руководство пользователя (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/Tabula-One-Guide-RU.pdf) — уроки, доска, PDF и кабинеты.
+- [Техническая инструкция (PDF)](https://raw.githubusercontent.com/alexvectorgsai/tabula-one-releases/main/Tabula-One-Install-RU.pdf) — актуальная версия для скачивания. Для первой установки используйте её или [инструкцию на GitHub](INSTALL.md). Внутри архива хранится версия документа на дату выпуска комплекта.
+- [Управление установленным сервером](ADMIN-README-RU.md) — задачи администратора после запуска.
+- [Все файлы ревизии 2026.12.06.4](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4) · [Контрольные суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/SHA256SUMS) · [Лицензия MIT](LICENSE).

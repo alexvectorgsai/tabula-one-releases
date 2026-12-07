@@ -1,7 +1,44 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Установка · Tabula One v0.2.77</title><style>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Установка · Tabula One v0.2.77</title><style>
 :root{--ink:#17382f;--muted:#486458;--green:#275d48;--rule:#c6d6c8;--paper:#fffefb;--wash:#edf3eb}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.58 system-ui,Segoe UI,sans-serif}header,main,footer{width:min(100% - 2rem,900px);margin:auto}header{margin-top:2rem;padding:2.5rem 0 1.2rem;border-top:5px solid var(--green)}.edition,footer{color:var(--muted)}h1{font:clamp(3rem,7vw,5rem)/1.03 Georgia,serif;margin:.3em 0}.intro{max-width:68ch}a{color:#185e48;text-underline-offset:3px}nav{padding:1.1rem 1.5rem;background:var(--wash);border-radius:6px}nav ol{columns:2;column-gap:2rem;margin:.5rem 0;padding-left:1.5rem}nav li{break-inside:avoid;margin:.2rem 0}section{margin:2.8rem 0;scroll-margin-top:16px}h2{font-size:1.65rem;line-height:1.18;border-top:1px solid var(--rule);padding-top:1rem}p{margin:.7rem 0}li{margin:.45rem 0}code{font: .88em/1.4 Consolas,monospace;overflow-wrap:anywhere}pre{background:#edf3eb;padding:1rem 1.2rem;overflow:auto;border-left:3px solid var(--green)}pre code{overflow-wrap:normal}table{border-collapse:collapse;width:100%;font-size:.94em}td,th{border-bottom:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top}th{background:var(--wash)}footer{padding:1.5rem 0 3rem;border-top:1px solid var(--rule)}@media(max-width:600px){nav ol{columns:1}body{font-size:16px}td,th{padding:.4rem}.edition{font-size:.9em}}@media print{header{margin-top:0}nav ol{columns:2}h2{break-after:avoid}pre,tr{break-inside:avoid}}
-</style><header><p class="edition">TABULA ONE &nbsp; / &nbsp; v0.2.77 &nbsp; / &nbsp; 2026.12.06.4</p><h1>Установка</h1><p class="intro">Руководство для частного репетитора и команды преподавателей. После установки у вас будет собственный сайт для занятий с личными кабинетами, видеозвонками, доской, PDF и записями. Участникам нужен браузер. Сервер, домен, файлы и резервные копии находятся под управлением владельца установки.</p><p><a href="Tabula-One-Install-RU.pdf">Сохранить техническое руководство в PDF</a> · <a href="Tabula-One-Guide-RU.pdf">Руководство пользователя</a> · <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4">Страница установки</a></p></header><main><nav aria-label="Содержание"><strong>Содержание</strong><ol><li><a href="#requirements">Подготовить сервер и доступ</a></li><li><a href="#network">Выбрать домен и открыть сеть</a></li><li><a href="#release-files">Получить и проверить комплект</a></li><li><a href="#configuration">Создать конфигурацию</a></li><li><a href="#first-start">Выполнить первый запуск</a></li><li><a href="#first-lesson">Создать кабинеты и принять первый урок</a></li><li><a href="#resend">Подключить письма через Resend</a></li><li><a href="#operations">Обслуживать работающий сервер</a></li><li><a href="#backup">Сделать согласованную резервную копию</a></li><li><a href="#restore">Восстановить работу из копии</a></li><li><a href="#updates">Проверять и устанавливать обновления</a></li><li><a href="#full-bundle">Перенести установку в новый полный комплект</a></li><li><a href="#agent">Обслужить агент при смене каталога</a></li><li><a href="#diagnostics">Найти источник неполадки</a></li></ol></nav><section id="requirements"><h2>1. Подготовить сервер и доступ</h2><p>Для работы в одиночку один человек может арендовать сервер, вести занятия и владеть кабинетом администратора. В команде заранее назначьте ответственных за домен, Linux-сервер, почту и восстановление из копии. Права в браузере и SSH-доступ выдаются раздельно. Для занятий создайте личные аккаунты преподавателей.</p>
-<p><strong>Что понадобится.</strong> Linux x86_64 с постоянным публичным IPv4, доступ по SSH или в консоль провайдера, Docker Engine для Linux и плагин Docker Compose версии 2.24.4 или выше. Команды выполняют в Bash под одной учётной записью с доступом к Docker. Установите системные утилиты <code>curl</code>, <code>sha256sum</code>, <code>tar</code>, <code>getent</code>, <code>ip</code>, <code>ss</code>, <code>df</code>, <code>free</code>, <code>flock</code> и <code>stat</code>. Для установки фоновой службы потребуются root или sudo. Инструкции по установке Docker зависят от дистрибутива. <a href="https://docs.docker.com/engine/install/">Docker Engine для Linux</a>.</p>
+</style><header><p class="edition">TABULA ONE   /   v0.2.77   /   2026.12.06.4</p><h1>Установка</h1><p class="intro">Руководство для частного репетитора и команды преподавателей. После установки у вас будет собственный сайт для занятий с личными кабинетами, видеозвонками, доской, PDF и записями. Участникам нужен браузер. Сервер, домен, файлы и резервные копии находятся под управлением владельца установки.</p><p>На новом сервере пройдите разделы 1–6 до первого урока. Если школа уже работает, начните с <a href="UPDATE.md#backup">резервной копии</a> и <a href="UPDATE.md#updates">порядка обновления</a>. Для перехода с ревизии <code>2026.12.06.3</code> на <code>2026.12.06.4</code> предусмотрен <a href="UPDATE.md#full-bundle">перенос в новый полный комплект</a>.</p>
+<p><a href="Tabula-One-Install-RU.pdf">Сохранить техническое руководство в PDF</a> · <a href="Tabula-One-Guide-RU.pdf">Руководство пользователя</a> · <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4">Страница установки</a></p></header><main><nav aria-label="Содержание"><strong>Содержание</strong><ol><li><a href="#requirements">Подготовить сервер и доступ</a></li><li><a href="#network">Выбрать домен и открыть сеть</a></li><li><a href="#release-files">Получить и проверить комплект</a></li><li><a href="#configuration">Создать конфигурацию</a></li><li><a href="#first-start">Выполнить первый запуск</a></li><li><a href="#first-lesson">Создать кабинеты и принять первый урок</a></li><li><a href="#resend">Подключить письма через Resend</a></li><li><a href="#operations">Обслуживать работающий сервер</a></li><li><a href="#backup">Сделать согласованную резервную копию</a></li><li><a href="#restore">Восстановить работу из копии</a></li><li><a href="#updates">Проверять и устанавливать обновления</a></li><li><a href="#full-bundle">Перенести установку в новый полный комплект</a></li><li><a href="#agent">Обслужить агент при смене каталога</a></li><li><a href="#diagnostics">Найти источник неполадки</a></li></ol></nav><section id="requirements"><h2>Подготовить сервер и доступ</h2>
+<p>Для работы в одиночку один человек может арендовать сервер, вести занятия и владеть кабинетом администратора. В команде заранее назначьте ответственных за домен, Linux-сервер, почту и восстановление из копии. Права в браузере и SSH-доступ выдаются раздельно. Для занятий создайте личные аккаунты преподавателей.</p>
+<p><strong>Что понадобится.</strong> Linux x86_64 с постоянным публичным IPv4, доступ по SSH или в консоль провайдера, Docker Engine для Linux и плагин Docker Compose версии 2.24.4 или выше. Уточните у провайдера, что публичный IPv4 назначен непосредственно сетевому интерфейсу сервера. Установщик проверяет его через <code>ip -4 addr</code>. Простого проброса портов через NAT для этой проверки недостаточно. Команды установки Tabula One выполняют в Bash под одной учётной записью с доступом к Docker. Установите системные утилиты <code>curl</code>, <code>sha256sum</code>, <code>tar</code>, <code>getent</code>, <code>ip</code>, <code>ss</code>, <code>df</code>, <code>free</code>, <code>flock</code> и <code>stat</code>. Для установки фоновой службы потребуются root или sudo.</p>
+<p><a id="ubuntu"></a></p>
+<h3 id="ubuntu-server-24.04-lts-amd64">Подготовить чистую Ubuntu Server 24.04 LTS (amd64)</h3>
+<p>Этот шаг предназначен для нового выделенного сервера Ubuntu 24.04 с интернетом. Если на сервере уже работает Docker, перейдите к <a href="#check-host">проверке готовности</a>. Для другого дистрибутива выберите его в <a href="https://docs.docker.com/engine/install/">инструкции Docker Engine для Linux</a>.</p>
+<p>Подключитесь по SSH или через консоль провайдера. Для установки системных пакетов войдите как root либо выполните <code>sudo -i</code>. Вставьте блок целиком. Он проверит версию Ubuntu и тип процессора, установит системные утилиты, добавит официальный APT-репозиторий Docker и установит Engine и Compose.</p>
+<pre><code class="language-bash">bash &lt;&lt;'TABULA_UBUNTU'
+set -eu
+. /etc/os-release
+test "$ID" = ubuntu
+test "$VERSION_CODENAME" = noble
+test "$(dpkg --print-architecture)" = amd64
+apt-get update
+apt-get install -y ca-certificates curl coreutils tar libc-bin iproute2 procps util-linux
+install -m 0755 -d /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+chmod a+r /etc/apt/keyrings/docker.asc
+cat &gt;/etc/apt/sources.list.d/docker.sources &lt;&lt;'EOF'
+Types: deb
+URIs: https://download.docker.com/linux/ubuntu
+Suites: noble
+Components: stable
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/docker.asc
+EOF
+apt-get update
+apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+TABULA_UBUNTU
+</code></pre>
+<p>После успешной установки на сервере с systemd запустите службу и проверьте, что она отвечает <code>active</code>.</p>
+<pre><code class="language-bash">systemctl enable --now docker &amp;&amp; systemctl is-active docker
+</code></pre>
+<p>Если входили через <code>sudo -i</code>, команда <code>exit</code> вернёт в прежнюю учётную запись. Для повседневной работы выберите одну доверенную учётную запись оператора. Членство в группе <code>docker</code> даёт права уровня root. Порядок предоставления доступа и повторного входа описан в <a href="https://docs.docker.com/engine/install/linux-postinstall/">руководстве Docker для Linux</a>.</p>
+<p><a id="check-host"></a></p>
+<h3 id="section-2">Проверить готовность сервера</h3>
+<p>Выполните команды от имени того оператора, который будет устанавливать Tabula One. Если <code>docker info</code> сообщает об отказе в доступе или недоступном демоне, проверьте службу и полномочия оператора до загрузки комплекта.</p>
 <pre><code class="language-bash">uname -m
 docker info --format '{{.OSType}}'
 docker compose version --short
@@ -9,7 +46,8 @@ free -h
 df -h .
 </code></pre>
 <p><strong>Ожидаемый результат.</strong> Первые две команды выводят <code>x86_64</code> и <code>linux</code>. Проверка установщика требует не менее 4 ГиБ оперативной памяти и свободного места больше выбранной ёмкости Garage плюс 20 ГиБ. Пример стартовой конфигурации для пилота — 6 vCPU, 8 ГиБ ОЗУ, 150 ГБ диска. Время записи, объём PDF и параллельные звонки влияют на нагрузку. До приглашения группы проведите пробный урок с ожидаемым числом устройств.</p>
-</section><section id="network"><h2>2. Выбрать домен и открыть сеть</h2><p>В DNS-зоне создайте три разные A-записи на один публичный IPv4 сервера. Для сайта можно взять весь домен или поддомен. Если на основном домене уже работает сайт, выделите поддомен для уроков. Для трёх записей выберите прямую адресацию без прокси CDN. Установщик проверяет назначение IPv4 локальному интерфейсу, соответствие A и отсутствие AAAA.</p>
+</section><section id="network"><h2>Выбрать домен и открыть сеть</h2>
+<p>В DNS-зоне создайте три разные A-записи на один публичный IPv4 сервера. Для сайта можно взять весь домен или поддомен. Если на основном домене уже работает сайт, выделите поддомен для уроков. Для трёх записей выберите прямую адресацию без прокси CDN. Установщик проверяет назначение IPv4 локальному интерфейсу, соответствие A и отсутствие AAAA.</p>
 <table>
 <thead>
 <tr>
@@ -64,22 +102,29 @@ df -h .
 </tbody>
 </table>
 <p>PostgreSQL, S3-интерфейс Garage, внутренний API и административные порты остаются во внутренней сети. При занятых 80/443 получите отдельный IP/хост или согласуйте маршрутизацию с владельцем действующего входа до установки. Установщик сам firewall и чужие службы не изменяет.</p>
-</section><section id="release-files"><h2>3. Получить и проверить комплект</h2><p>В <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4">выпуске v0.2.77 на GitHub</a> раскройте <strong>Assets</strong>. Скачайте <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz">полный комплект Linux</a> и <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz.sha256">контрольную сумму</a>. Там же доступны <a href="Tabula-One-Guide-RU.pdf">руководство пользователя</a> и <a href="Tabula-One-Install-RU.pdf">техническая инструкция</a>. На сервере с интернетом скачайте оба файла командами ниже. Без интернета перенесите архив и сумму и выполните только проверку SHA-256.</p>
+</section><section id="release-files"><h2>Получить и проверить комплект</h2>
+<p>Для первой установки скачайте <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz">полный комплект Linux</a> и <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz.sha256">его контрольную сумму</a>. Оба файла находятся в <strong>Assets</strong> <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4">выпуска v0.2.77 на GitHub</a>. Имя установщика заканчивается на <code>-bundle.4.tar.gz</code>. Кнопка <strong>Code → Download ZIP</strong> и строки <strong>Source code (zip / tar.gz)</strong> содержат файлы публичного репозитория. В них отсутствуют команда <code>./tabula</code> и готовые образы Docker.</p>
+<p><strong>С интернетом на сервере.</strong> Войдите как оператор установки, перейдите в выбранную папку для загрузок и скачайте оба файла. Продолжайте после успешного завершения обеих загрузок.</p>
 <pre><code class="language-bash">repo=https://github.com/alexvectorgsai/tabula-one-releases
 release="$repo/releases/download/server-2026.12.06.4"
 bundle=tabula-one-server-v0.2.77-bundle.4.tar.gz
-curl -fL -O "$release/$bundle" -O "$release/$bundle.sha256"
-sha256sum --check "$bundle.sha256"
+curl -fLO "$release/$bundle" &amp;&amp;
+  curl -fLO "$release/$bundle.sha256"
 </code></pre>
-<p>При результате <code>OK</code> распакуйте комплект. При несовпадении заново скачайте архив и сумму одной ревизии.</p>
-<pre><code class="language-bash">mkdir tabula-one-077
-tar --no-same-owner -xzf "$bundle" -C tabula-one-077
-cd tabula-one-077
-./tabula help
-./tabula load
+<p><strong>Без интернета на сервере.</strong> Скачайте архив и его сумму на другом устройстве, перенесите в одну папку на сервере и откройте эту папку в терминале.</p>
+<p><strong>В обоих случаях</strong> выполните следующий блок из папки с архивом и файлом суммы. Он проверит SHA-256, создаст новую папку и распакует полный комплект. При ошибке выполнение блока остановится. Если папка уже существует, задайте новое имя в переменной <code>install_dir</code> или перейдите к <a href="UPDATE.md#full-bundle">переносу действующей установки</a>. При несовпадении суммы заново скачайте оба файла одной ревизии.</p>
+<pre><code class="language-bash">bundle=tabula-one-server-v0.2.77-bundle.4.tar.gz
+install_dir=tabula-one-077
+sha256sum --check "$bundle.sha256" &amp;&amp;
+  mkdir -- "$install_dir" &amp;&amp;
+  tar --no-same-owner -xzf "$bundle" -C "$install_dir" &amp;&amp;
+  cd -- "$install_dir" &amp;&amp;
+  ./tabula help &amp;&amp;
+  ./tabula load
 </code></pre>
 <p><code>load</code> сверяет контрольные файлы и загружает в Docker пять образов из <code>images.tar</code>. Результат успешной загрузки — <code>Release images verified and loaded.</code> Сохраните установочный архив, сумму и адрес рабочего каталога. В дальнейших примерах команды выполняются из этого каталога. Приложению во время эксплуатации нужны сеть для публичных уроков и сертификатов, а при подключении — доступ к почтовому сервису и каналу обновлений.</p>
-</section><section id="configuration"><h2>4. Создать конфигурацию</h2><p>Укажите имя проекта Docker Compose, свои три DNS-имени, IPv4 и ёмкость объектов. Проект начинается со строчной латинской буквы, содержит от 3 до 41 символа. Допустимы строчные латинские буквы, цифры и дефис. Имена узлов указывают без <code>https://</code>, порта и пути.</p>
+</section><section id="configuration"><h2>Создать конфигурацию</h2>
+<p>Укажите имя проекта Docker Compose, свои три DNS-имени, IPv4 и ёмкость объектов. Проект начинается со строчной латинской буквы, содержит от 3 до 41 символа. Допустимы строчные латинские буквы, цифры и дефис. Имена узлов указывают без <code>https://</code>, порта и пути.</p>
 <pre><code class="language-bash">./tabula configure \
   --project=school \
   --site=class.example.org \
@@ -91,7 +136,8 @@ cd tabula-one-077
 <p>Замените примеры своими значениями <strong>до запуска</strong>. Для сайта на корневом домене меняется <code>--site</code>. Конфигуратор собирает публичный URL и разрешённый origin из этого имени. Установку на путь вида <code>example.org/school</code> данный генератор не настраивает.</p>
 <p><strong>Как выбрать ёмкость.</strong> <code>--storage-gib</code> принимает целое значение 1–1024 ГиБ. Без параметра конфигуратор задаёт 10 000 000 000 байт. Планируйте место отдельно для базы PostgreSQL, образов, временной обработки записей и резервных копий. При 50 ГиБ для Garage проверка потребует более 70 ГиБ свободного места на файловой системе рабочего каталога. Отдельно проверьте место на диске Docker, если он расположен на другом томе.</p>
 <p><strong>Что создаётся.</strong> В <code>deploy/server/.env</code> сохраняются идентификатор установки, имя проекта и сетевые параметры. В <code>deploy/server/.secrets</code> находятся собственные секреты установки. В редакторе измените только <code>LC_BIND=127.0.0.1</code> на <code>LC_BIND=&lt;ваш публичный IPv4&gt;</code>. Ограниченные права доступа сохраните. Повторный <code>configure</code> на готовой конфигурации завершится ошибкой. ID установки, исходная конфигурация и тома образуют единый комплект для восстановления.</p>
-</section><section id="first-start"><h2>5. Выполнить первый запуск</h2><pre><code class="language-bash">./tabula identity
+</section><section id="first-start"><h2>Выполнить первый запуск</h2>
+<pre><code class="language-bash">./tabula identity
 ./tabula preflight
 ./tabula start
 ./tabula status
@@ -99,7 +145,8 @@ cd tabula-one-077
 <p><code>identity</code> выводит ID установки. Запишите его вместе с путём и именем проекта в журнал эксплуатации. <code>preflight</code> предназначен для первого запуска. Он проверяет Linux, Docker, DNS, привязку адреса, порты, права конфигурации, доступную память/диск и отсутствие томов существующего проекта. При сообщении о ранее созданных томах сначала найдите рабочую конфигурацию этой установки.</p>
 <p><code>start</code> создаёт службу обновления, запускает сервисы из локальных образов и ждёт их готовности. На первом запуске служебный контейнер <code>setup</code> подготавливает хранилище и БД. При запросе sudo подтвердите установку службы под учётной записью оператора. В <code>status</code> проверьте состояние API, PostgreSQL, Garage, Caddy, LiveKit и cleanup. Для одноразового <code>setup</code> успешным состоянием является <code>Exited (0)</code>.</p>
 <p><strong>Публичная проверка.</strong> С другого подключения откройте <code>https://&lt;ваш-сайт&gt;</code>. Браузер должен показать именно вашу площадку и действительный сертификат. Проверьте перенаправление с HTTP на HTTPS. Если главная открывается только на сервере, сверьте A-записи, <code>LC_BIND</code> и правила обоих firewall. Открытие страницы проверяет HTTPS, а прохождение медиатрафика проверяется отдельным пробным звонком.</p>
-</section><section id="first-lesson"><h2>6. Создать кабинеты и принять первый урок</h2><pre><code class="language-bash">./tabula master
+</section><section id="first-lesson"><h2>Создать кабинеты и принять первый урок</h2>
+<pre><code class="language-bash">./tabula master
 ./tabula teacher
 </code></pre>
 <p>Первая команда создаёт учётную запись с ролью <strong>Администратор организации</strong>, вторая — преподавателя. Пароли вводятся скрыто. Для репетитора разумно разделить административную учётную запись и рабочий кабинет. Для команды создайте отдельный аккаунт каждому преподавателю. Повтор команды с занятым адресом не меняет существующий пароль. Публичная регистрация учителей закрыта. На один урок предусмотрено до 30 ученических мест.</p>
@@ -110,7 +157,8 @@ cd tabula-one-077
 <li>Откройте тестовый PDF, перейдите на другую страницу, добавьте объект на доску и разрешите ученику предусмотренное взаимодействие. Сервер принимает PDF до 300 МиБ и до 100 страниц. Завершите урок и проверьте сохранённые материалы. Если планируете запись, снимите короткий фрагмент и дождитесь доступного для просмотра результата.</li>
 </ol>
 <p>Для проверки именно TURN технический специалист может посмотреть выбранную пару ICE-кандидатов в статистике WebRTC браузера. Тип <code>relay</code> подтверждает использование ретранслятора в этом звонке. Успех на домашнем Wi-Fi и доступность TCP 443 сами по себе этого не подтверждают. Для занятий см. <a href="Tabula-One-Guide-RU.pdf">руководство пользователя</a>.</p>
-</section><section id="resend"><h2>7. Подключить письма через Resend</h2><p>По умолчанию почта выключена. Команды создания учётных записей работают без почты. Для приглашений преподавателей, восстановления пароля и уведомлений о его смене понадобится свой подтверждённый домен отправителя. Адрес для входа администратора, адрес From и работающий ящик Reply-To могут различаться.</p>
+</section><section id="resend"><h2>Подключить письма через Resend</h2>
+<p>По умолчанию почта выключена. Команды создания учётных записей работают без почты. Для приглашений преподавателей, восстановления пароля и уведомлений о его смене понадобится свой подтверждённый домен отправителя. Адрес для входа администратора, адрес From и работающий ящик Reply-To могут различаться.</p>
 <ol>
 <li>В своём аккаунте Resend добавьте домен отправителя или отдельный поддомен. Внесите DNS-записи и приоритеты, показанные для этого домена. Сохраните действующие записи входящей почты. Дождитесь статуса <strong>Verified</strong>. Отключите отслеживание открытий и переходов для домена служебных писем. <a href="https://resend.com/docs/dashboard/domains/introduction">Домены Resend</a>.</li>
 <li>Создайте API-ключ с правом отправки и ограничьте его нужным доменом. Запишите его в защищённое хранилище. <a href="https://resend.com/docs/dashboard/api-keys/introduction">Права ключей Resend</a>.</li>
@@ -121,7 +169,8 @@ cd tabula-one-077
 ./tabula mail status
 </code></pre>
 <p><strong>Проверка.</strong> Отправьте приглашение на контролируемый тестовый адрес. Проверьте фактическое получение, отправителя и домен ссылки. Отдельно пройдите восстановление на тестовом аккаунте. Параметры генератора по умолчанию дают приглашению преподавателя 168 часов и ссылке восстановления 30 минут. Статус локальной настройки не подтверждает доставку письма. При отказе проверьте домен/ключ/квоту в Resend и папку спама. Отключение выполняется через <code>./tabula mail disable</code> с последующим <code>./tabula start</code> в согласованное окно.</p>
-</section><section id="operations"><h2>8. Обслуживать работающий сервер</h2><pre><code class="language-bash">./tabula status
+</section><section id="operations"><h2>Обслуживать работающий сервер</h2>
+<pre><code class="language-bash">./tabula status
 ./tabula identity
 df -h .
 docker system df
@@ -142,7 +191,8 @@ tabula_compose logs --since 15m --tail 150 api edge
 </code></pre>
 <p>Проверяйте заполнение диска с объектами Garage и диска Docker, срок действия сертификата, успешность резервной копии и доставку контрольного письма. Объём файлов и продолжительность хранения записей учитывайте при выборе диска. <code>./tabula stop</code> останавливает контейнеры с сохранением их томов. Удаление томов Docker при обслуживании может уничтожить данные.</p>
 <p>При сбое сохраните время с часовым поясом, выпуск, статус служб и сообщения за нужный интервал. Закройте в передаваемом фрагменте email, имена учеников, приглашения и токены. Полные <code>.env</code>, <code>.secrets</code> и содержимое базы оставляйте у ответственного оператора.</p>
-</section><section id="backup"><h2>9. Сделать согласованную резервную копию</h2><p>Выберите частоту по допустимой потере данных и времени восстановления. Для небольшой установки воспроизводимый вариант — холодный снимок виртуальной машины со всеми подключёнными дисками. Если Docker или Garage хранят данные на отдельном устройстве, включите его в ту же точку восстановления. Храните копию вне основного сервера с ограниченным доступом и проверьте восстановление на изолированной машине.</p>
+</section><section id="backup"><h2>Сделать согласованную резервную копию</h2>
+<p>Выберите частоту по допустимой потере данных и времени восстановления. Для небольшой установки воспроизводимый вариант — холодный снимок виртуальной машины со всеми подключёнными дисками. Если Docker или Garage хранят данные на отдельном устройстве, включите его в ту же точку восстановления. Храните копию вне основного сервера с ограниченным доступом и проверьте восстановление на изолированной машине.</p>
 <ol>
 <li>Назначьте окно. Завершите уроки и записи, дождитесь обработки и догрузки материалов. Закройте доступ к новым изменениям. Завершите все начатые обновления из браузера и командной строки.</li>
 <li>Запишите версию комплекта, <code>./tabula identity</code>, имя проекта, путь установки, дату и объём доступного диска. Если нужен дополнительный переносимый дамп базы, выполните приведённые команды, пока PostgreSQL работает.</li>
@@ -158,7 +208,8 @@ tabula_compose exec -T postgres pg_restore --list &lt; "$dump" &gt;/dev/null
 sha256sum "$dump" &gt; "$dump.sha256"
 </code></pre>
 <p>Продолжайте только при успешном завершении каждой команды. Список <code>pg_restore</code> проверяет читаемость оглавления. Работоспособность данных подтверждает пробное восстановление. Дамп PostgreSQL покрывает базу; PDF, записи, оформление, ключи и сертификаты сохраняются отдельно в полном снимке.</p>
-</section><section id="restore"><h2>10. Восстановить работу из копии</h2><p><strong>Состав комплекта восстановления.</strong> Сохраните каталог установки с <code>deploy/server/.env</code>, всем <code>.secrets</code>, <code>.tabula-updates</code> и файлами очереди, образы нужного выпуска и тома Docker. <code>postgres_data</code> содержит базу. <code>storage_meta</code> и <code>storage_data</code> восстанавливаются вместе. В снимок включите также <code>centre_branding</code>, <code>recording_work</code>, <code>pdf_pages</code>, <code>api_config</code>, <code>worker_config</code>, <code>caddy_data</code> и <code>caddy_config</code>. Имена на хосте зависят от проекта Compose. Только полный набор сохраняет согласованность учётных записей, ссылок в базе и содержимого объектов.</p>
+</section><section id="restore"><h2>Восстановить работу из копии</h2>
+<p><strong>Состав комплекта восстановления.</strong> Сохраните каталог установки с <code>deploy/server/.env</code>, всем <code>.secrets</code>, <code>.tabula-updates</code> и файлами очереди, образы нужного выпуска и тома Docker. <code>postgres_data</code> содержит базу. <code>storage_meta</code> и <code>storage_data</code> восстанавливаются вместе. В снимок включите также <code>centre_branding</code>, <code>recording_work</code>, <code>pdf_pages</code>, <code>api_config</code>, <code>worker_config</code>, <code>caddy_data</code> и <code>caddy_config</code>. Имена на хосте зависят от проекта Compose. Только полный набор сохраняет согласованность учётных записей, ссылок в базе и содержимого объектов.</p>
 <ol>
 <li>В панели провайдера восстановите копию всех дисков в отдельную машину. Изолируйте её от публичного входа, почтовых отправлений и действующей установки. Старый и восстановленный серверы не должны одновременно принимать изменения для одного домена.</li>
 <li>Войдите через консоль, проверьте привязку томов, каталог установки и владельцев конфигурации. Сверьте <code>./tabula identity</code> с журналом. Установка использует прежние ID, имена проекта и секреты. Команда <code>configure</code> нужна только для новой установки.</li>
@@ -166,7 +217,8 @@ sha256sum "$dump" &gt; "$dump.sha256"
 <li>На восстановленном экземпляре проверьте вход, роли, расписание, старый урок, PDF, рисунок, запись с воспроизведением и оформление. При вводе в эксплуатацию проверьте сертификат, двусторонний звонок и доставку тестового письма. Запишите время восстановления и дату последней доступной работы.</li>
 </ol>
 <p>При аварии сначала закройте запись на повреждённую систему и сохраните её текущее состояние для разбора. Для боевого возврата целой копии владелец определяет, как учитывать изменения между временем копии и аварией. Универсальных команд <code>./tabula backup</code> и <code>./tabula restore</code> в этом комплекте нет.</p>
-</section><section id="updates"><h2>11. Проверять и устанавливать обновления</h2><p>Начиная с ревизии 2026.12.06.4, <strong>Администрирование → Обновление сервера → Проверить обновления</strong> получает <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/latest/download/latest.json">подписанное описание версии с GitHub</a>. Для сети разрешите HTTPS к github.com и release-assets.githubusercontent.com. GitHub перенаправляет запрос к выпуску и выдаёт временную ссылку для загрузки. В терминале из каталога установки выполните:</p>
+</section><section id="updates"><h2>Проверять и устанавливать обновления</h2>
+<p>Начиная с ревизии 2026.12.06.4, <strong>Администрирование → Обновление сервера → Проверить обновления</strong> получает <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/latest/download/latest.json">подписанное описание версии с GitHub</a>. Для сети разрешите HTTPS к github.com и release-assets.githubusercontent.com. GitHub перенаправляет запрос к выпуску и выдаёт временную ссылку для загрузки. В терминале из каталога установки выполните:</p>
 <pre><code class="language-bash">./tabula update check
 </code></pre>
 <p>После подтверждения совместимости, успешной внешней копии, окончания уроков, звонков, записей и фоновых заданий установки:</p>
@@ -176,7 +228,8 @@ sha256sum "$dump" &gt; "$dump.sha256"
 <p>Обновлятор проверяет подпись, целостность, базовую версию и состояние установки. На время переключения возможен перерыв. После установки проверьте сохранённые материалы и урок с двух устройств. Сохраните журнал, прежние образы и копию.</p>
 <p><strong>Без интернета на сервере.</strong> На другом устройстве откройте <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases">публичные выпуски</a>. Из Assets одного совместимого выпуска перенесите на сервер подписанный <code>latest.json</code> и соответствующий файл <code>tabula-one-update-РЕВИЗИЯ.json.gz</code>. Укажите пути к обоим файлам в <code>./tabula update install --release=/путь/latest.json --payload=/путь/пакет.json.gz</code>. Проверка подписи и совместимости сохраняется.</p>
 <p><code>./tabula update rollback</code> возвращает приложение после поддерживаемой попытки обновления при свободном окне. Команда не возвращает базу к состоянию старого дампа. Если выпуск требует изменения схемы или полного комплекта, следуйте порядку конкретного выпуска и заранее проверьте восстановление. <a href="UPDATE.md">Отдельная инструкция по обновлению</a>.</p>
-</section><section id="full-bundle"><h2>12. Перенести установку в новый полный комплект</h2><p><strong>Переход с 2026.12.06.3 на 2026.12.06.4.</strong> Агент прежней ревизии обращается к прежнему каналу и самостоятельно на GitHub не переключится. Скачайте <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4">полный комплект и сумму</a> и выполните перенос ниже. Так же поступайте при статусе «Требуется полный комплект». Для чистой установки см. разделы 1–6.</p>
+</section><section id="full-bundle"><h2>Перенести установку в новый полный комплект</h2>
+<p><strong>Переход с 2026.12.06.3 на 2026.12.06.4.</strong> Агент прежней ревизии обращается к прежнему каналу и самостоятельно на GitHub не переключится. Скачайте <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4">полный комплект и сумму</a> и выполните перенос ниже. Так же поступайте при статусе «Требуется полный комплект». Для чистой установки см. разделы 1–6.</p>
 <ol>
 <li>Запишите путь действующего комплекта, <code>./tabula identity</code>, проект и выпуск. Завершите уроки, записи и задания обновления. Закройте приём новых работ на время переноса. Проверьте внешнюю копию и возможность восстановить прежнюю установку.</li>
 <li>Распакуйте проверенный архив в <strong>новую</strong> папку, выполните в ней <code>./tabula load</code>. При переносе сохраните права, владельцев и всё содержимое <code>deploy/server/.env</code> и <code>deploy/server/.secrets</code> из действующего комплекта, включая <code>account-mail</code> при включённой почте. Старый каталог, его историю <code>.tabula-updates</code> и резервные образы сохраните. Повторный <code>configure</code> создаёт другую установку.</li>
@@ -193,7 +246,8 @@ tabula_compose up --no-deps --no-build --pull never \
 <li>Подключите агент к целевой папке по разделу 13. Проверьте входы, прежний урок и PDF, просмотр записи, почту и проверку обновлений в браузере. Возобновите занятия после успешной проверки.</li>
 </ol>
 <p>При неудаче держите площадку закрытой для изменений. Зафиксируйте стадию сбоя, версию и состояние схемы. Вернуть предыдущую систему целиком позволяет ранее проверенная согласованная копия. Переход в прежнюю папку приложения без учёта схемы или последующих изменений может привести к потере доступа к данным.</p>
-</section><section id="agent"><h2>13. Обслужить агент при смене каталога</h2><p>Этот порядок нужен, если та же установка с тем же ID переносится в другую папку или возвращается в прежнюю. При обычном запуске из действующего каталога отдельный перезапуск агента не требуется.</p>
+</section><section id="agent"><h2>Обслужить агент при смене каталога</h2>
+<p>Этот порядок нужен, если та же установка с тем же ID переносится в другую папку или возвращается в прежнюю. При обычном запуске из действующего каталога отдельный перезапуск агента не требуется.</p>
 <p><strong>До остановки.</strong> На время работ договоритесь, что новые проверки и установки запускать нельзя. Дождитесь конечного результата каждого начатого задания в интерфейсе и завершения обновлятора в терминале. Если после прерывания требуется восстановление, сначала выполните штатную процедуру для незавершённой попытки. <code>./tabula stop</code> останавливает контейнеры; фоновый агент обновления работает на хосте отдельно. Прерывание службы во время установки может остановить дочерний обновлятор.</p>
 <p><strong>При systemd.</strong> После предусмотренного переносом запуска <code>./tabula start</code> из целевой папки переподключите службу к этой папке. Имя службы определяется ID и совпадает для старого и нового каталога. Команда старта устанавливает unit и выполняет <code>enable --now</code>. Уже работающий процесс может остаться в старой папке после перезагрузки определения unit.</p>
 <pre><code class="language-bash">unit="tabula-update-$(./tabula identity).service"
@@ -206,7 +260,8 @@ pwd -P
 </code></pre>
 <p>Признаки успеха — <code>active</code>, целевая папка в <code>ExecStart</code> и совпадение двух последних путей. Unit передаёт абсолютный путь аргументом; агент сам выполняет <code>cd</code>. В новой папке файл <code>.tabula-web-update/heartbeat</code> должен обновляться примерно каждые пять секунд и содержать ревизию текущего комплекта. Выполните обычную проверку версии через интерфейс.</p>
 <p><strong>Без systemd.</strong> Блокировка и очередь принадлежат каждой папке. В старой папке прочитайте PID через <code>sudo cat .tabula-updates/web-jobs/agent.pid</code>. Подставьте число в <code>ps -p PID -o args=</code> и <code>sudo readlink -e /proc/PID/cwd</code>. Только если это <code>web-update-agent.sh run</code> нужного старого каталога и обновление завершено, остановите его командой <code>sudo kill -TERM PID</code> и дождитесь его выхода. Альтернатива — согласованная перезагрузка хоста после завершения обновлений. Включите агент через <code>./tabula start</code> только из выбранной папки и проверьте heartbeat. При возврате в прежний каталог повторите для него тот же порядок после восстановления совместимого приложения и данных.</p>
-</section><section id="diagnostics"><h2>14. Найти источник неполадки</h2><table>
+</section><section id="diagnostics"><h2>Найти источник неполадки</h2>
+<table>
 <thead>
 <tr>
 <th>Симптом</th>
@@ -243,4 +298,4 @@ pwd -P
 <p>Для разбора конкретного занятия в <strong>Администрирование → Диагностика уроков</strong> включите сбор на семь дней. Преподаватель может отметить момент сбоя. Запишите время и часовой пояс, роль, браузер, тип сети и последовательность действий. Перед предоставлением отчёта проверьте, кому передаёте данные. Срок хранения отчётов — семь дней.</p>
 <p><strong>Что держать под рукой.</strong> <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/latest">Установка и файлы</a>, <a href="Tabula-One-Guide-RU.pdf">руководство пользователя</a>, <a href="https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4">исходники и условия поставки</a>, <a href="https://docs.docker.com/reference/cli/docker/compose/">справка Docker Compose</a>.</p>
 
-</section></main><footer>Tabula One · Самостоятельная установка · Linux x86_64.</footer></html>
+</section></main><footer>Tabula One · Самостоятельная установка · Linux x86_64.</footer></head></html>

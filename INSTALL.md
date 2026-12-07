@@ -4,13 +4,62 @@
 
 Руководство для частного репетитора и команды преподавателей. После установки у вас будет собственный сайт для занятий с личными кабинетами, видеозвонками, доской, PDF и записями. Участникам нужен браузер. Сервер, домен, файлы и резервные копии находятся под управлением владельца установки.
 
+На новом сервере пройдите разделы 1–6 до первого урока. Если школа уже работает, начните с [резервной копии](UPDATE.md#backup) и [порядка обновления](UPDATE.md#updates). Для перехода с ревизии `2026.12.06.3` на `2026.12.06.4` предусмотрен [перенос в новый полный комплект](UPDATE.md#full-bundle).
+
 ## 1. Подготовить сервер и доступ
 
 <a id="requirements"></a>
 
 Для работы в одиночку один человек может арендовать сервер, вести занятия и владеть кабинетом администратора. В команде заранее назначьте ответственных за домен, Linux-сервер, почту и восстановление из копии. Права в браузере и SSH-доступ выдаются раздельно. Для занятий создайте личные аккаунты преподавателей.
 
-**Что понадобится.** Linux x86_64 с постоянным публичным IPv4, доступ по SSH или в консоль провайдера, Docker Engine для Linux и плагин Docker Compose версии 2.24.4 или выше. Команды выполняют в Bash под одной учётной записью с доступом к Docker. Установите системные утилиты `curl`, `sha256sum`, `tar`, `getent`, `ip`, `ss`, `df`, `free`, `flock` и `stat`. Для установки фоновой службы потребуются root или sudo. Инструкции по установке Docker зависят от дистрибутива. [Docker Engine для Linux](https://docs.docker.com/engine/install/).
+**Что понадобится.** Linux x86_64 с постоянным публичным IPv4, доступ по SSH или в консоль провайдера, Docker Engine для Linux и плагин Docker Compose версии 2.24.4 или выше. Уточните у провайдера, что публичный IPv4 назначен непосредственно сетевому интерфейсу сервера. Установщик проверяет его через `ip -4 addr`. Простого проброса портов через NAT для этой проверки недостаточно. Команды установки Tabula One выполняют в Bash под одной учётной записью с доступом к Docker. Установите системные утилиты `curl`, `sha256sum`, `tar`, `getent`, `ip`, `ss`, `df`, `free`, `flock` и `stat`. Для установки фоновой службы потребуются root или sudo.
+
+<a id="ubuntu"></a>
+
+### Подготовить чистую Ubuntu Server 24.04 LTS (amd64)
+
+Этот шаг предназначен для нового выделенного сервера Ubuntu 24.04 с интернетом. Если на сервере уже работает Docker, перейдите к [проверке готовности](#check-host). Для другого дистрибутива выберите его в [инструкции Docker Engine для Linux](https://docs.docker.com/engine/install/).
+
+Подключитесь по SSH или через консоль провайдера. Для установки системных пакетов войдите как root либо выполните `sudo -i`. Вставьте блок целиком. Он проверит версию Ubuntu и тип процессора, установит системные утилиты, добавит официальный APT-репозиторий Docker и установит Engine и Compose.
+
+```bash
+bash <<'TABULA_UBUNTU'
+set -eu
+. /etc/os-release
+test "$ID" = ubuntu
+test "$VERSION_CODENAME" = noble
+test "$(dpkg --print-architecture)" = amd64
+apt-get update
+apt-get install -y ca-certificates curl coreutils tar libc-bin iproute2 procps util-linux
+install -m 0755 -d /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+chmod a+r /etc/apt/keyrings/docker.asc
+cat >/etc/apt/sources.list.d/docker.sources <<'EOF'
+Types: deb
+URIs: https://download.docker.com/linux/ubuntu
+Suites: noble
+Components: stable
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/docker.asc
+EOF
+apt-get update
+apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+TABULA_UBUNTU
+```
+
+После успешной установки на сервере с systemd запустите службу и проверьте, что она отвечает `active`.
+
+```bash
+systemctl enable --now docker && systemctl is-active docker
+```
+
+Если входили через `sudo -i`, команда `exit` вернёт в прежнюю учётную запись. Для повседневной работы выберите одну доверенную учётную запись оператора. Членство в группе `docker` даёт права уровня root. Порядок предоставления доступа и повторного входа описан в [руководстве Docker для Linux](https://docs.docker.com/engine/install/linux-postinstall/).
+
+<a id="check-host"></a>
+
+### Проверить готовность сервера
+
+Выполните команды от имени того оператора, который будет устанавливать Tabula One. Если `docker info` сообщает об отказе в доступе или недоступном демоне, проверьте службу и полномочия оператора до загрузки комплекта.
 
 ```bash
 uname -m
@@ -49,24 +98,31 @@ PostgreSQL, S3-интерфейс Garage, внутренний API и админ
 
 <a id="release-files"></a>
 
-В [выпуске v0.2.77 на GitHub](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4) раскройте **Assets**. Скачайте [полный комплект Linux](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz) и [контрольную сумму](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz.sha256). Там же доступны [руководство пользователя](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/Tabula-One-Guide-RU.pdf) и [техническая инструкция](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/Tabula-One-Install-RU.pdf). На сервере с интернетом скачайте оба файла командами ниже. Без интернета перенесите архив и сумму и выполните только проверку SHA-256.
+Для первой установки скачайте [полный комплект Linux](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz) и [его контрольную сумму](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.06.4/tabula-one-server-v0.2.77-bundle.4.tar.gz.sha256). Оба файла находятся в **Assets** [выпуска v0.2.77 на GitHub](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.06.4). Имя установщика заканчивается на `-bundle.4.tar.gz`. Кнопка **Code → Download ZIP** и строки **Source code (zip / tar.gz)** содержат файлы публичного репозитория. В них отсутствуют команда `./tabula` и готовые образы Docker.
+
+**С интернетом на сервере.** Войдите как оператор установки, перейдите в выбранную папку для загрузок и скачайте оба файла. Продолжайте после успешного завершения обеих загрузок.
 
 ```bash
 repo=https://github.com/alexvectorgsai/tabula-one-releases
 release="$repo/releases/download/server-2026.12.06.4"
 bundle=tabula-one-server-v0.2.77-bundle.4.tar.gz
-curl -fL -O "$release/$bundle" -O "$release/$bundle.sha256"
-sha256sum --check "$bundle.sha256"
+curl -fLO "$release/$bundle" &&
+  curl -fLO "$release/$bundle.sha256"
 ```
 
-При результате `OK` распакуйте комплект. При несовпадении заново скачайте архив и сумму одной ревизии.
+**Без интернета на сервере.** Скачайте архив и его сумму на другом устройстве, перенесите в одну папку на сервере и откройте эту папку в терминале.
+
+**В обоих случаях** выполните следующий блок из папки с архивом и файлом суммы. Он проверит SHA-256, создаст новую папку и распакует полный комплект. При ошибке выполнение блока остановится. Если папка уже существует, задайте новое имя в переменной `install_dir` или перейдите к [переносу действующей установки](UPDATE.md#full-bundle). При несовпадении суммы заново скачайте оба файла одной ревизии.
 
 ```bash
-mkdir tabula-one-077
-tar --no-same-owner -xzf "$bundle" -C tabula-one-077
-cd tabula-one-077
-./tabula help
-./tabula load
+bundle=tabula-one-server-v0.2.77-bundle.4.tar.gz
+install_dir=tabula-one-077
+sha256sum --check "$bundle.sha256" &&
+  mkdir -- "$install_dir" &&
+  tar --no-same-owner -xzf "$bundle" -C "$install_dir" &&
+  cd -- "$install_dir" &&
+  ./tabula help &&
+  ./tabula load
 ```
 
 `load` сверяет контрольные файлы и загружает в Docker пять образов из `images.tar`. Результат успешной загрузки — `Release images verified and loaded.` Сохраните установочный архив, сумму и адрес рабочего каталога. В дальнейших примерах команды выполняются из этого каталога. Приложению во время эксплуатации нужны сеть для публичных уроков и сертификатов, а при подключении — доступ к почтовому сервису и каналу обновлений.
