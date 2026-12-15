@@ -4,6 +4,18 @@ Tabula One — онлайн-класс с видеосвязью, доской �
 
 **[Пошаговая установка на новом сервере](INSTALL.md#requirements)** · **[Скачать полный установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.15.1/tabula-one-server-v0.2.81-bundle.1.tar.gz)** · **[Скачать его SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.15.1/tabula-one-server-v0.2.81-bundle.1.tar.gz.sha256)**
 
+## Интерактивные руководства на русском языке
+
+**[Руководство пользователя](Tabula-One-Guide-RU.pdf)** · [Скачать PDF](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.15.1/Tabula-One-Guide-RU.pdf)
+
+Как получить доступ, провести урок, работать с доской и PDF, выдать домашнее задание и посмотреть запись.
+
+**[Руководство администратора](Tabula-One-Install-RU.pdf)** · [Скачать PDF](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.15.1/Tabula-One-Install-RU.pdf)
+
+Как установить Tabula One, настроить сервер, создать кабинеты, сделать резервную копию и обновить систему.
+
+Чтобы пользоваться оглавлением и ссылками внутри руководства, скачайте PDF и откройте его в браузере или приложении для чтения PDF.
+
 ## Первая установка
 
 1. Подготовьте сервер Linux x86_64 с постоянным публичным IPv4, SSH-доступом, Docker Engine и плагином Compose версии 2.24.4 или выше. Понадобятся домен и три DNS-имени для сайта, медиасервера и TURN. В инструкции есть [подготовка чистой Ubuntu Server 24.04](INSTALL.md#ubuntu) и [настройка DNS и портов](INSTALL.md#network).
@@ -17,9 +29,7 @@ Tabula One — онлайн-класс с видеосвязью, доской �
 
 Перед изменениями сохраните [согласованную резервную копию](UPDATE.md#backup). Для перехода с ревизии `2026.12.06.3` или более ранней следуйте [переносу в новый полный комплект](UPDATE.md#full-bundle). Он сохраняет ID установки, конфигурацию, кабинеты и материалы. Начиная с ревизии `2026.12.06.4` доступна [проверка обновлений через GitHub](UPDATE.md#updates).
 
-## Руководства и файлы выпуска
+## Управление сервером и файлы выпуска
 
-- [Руководство пользователя (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.15.1/Tabula-One-Guide-RU.pdf) — уроки, доска, PDF и кабинеты.
-- [Техническая инструкция (PDF)](https://raw.githubusercontent.com/alexvectorgsai/tabula-one-releases/main/Tabula-One-Install-RU.pdf) — актуальная версия для скачивания. Для первой установки используйте её или [инструкцию на GitHub](INSTALL.md). Внутри архива хранится версия документа на дату выпуска комплекта.
 - [Управление установленным сервером](ADMIN-README-RU.md) — задачи администратора после запуска.
 - [Все файлы ревизии 2026.12.15.1](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.15.1) · [Контрольные суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.15.1/SHA256SUMS) · [Лицензия MIT](LICENSE).
