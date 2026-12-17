@@ -5,12 +5,12 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.16.1",
-    "sourceCommit": "3d90a15fbae9a0b3c4d271dd65434bd6ed18333c",
-    "sourceRelease": "v0.2.83",
-    "sourceArchiveSha256": "f00cf0c0e0772dd18b51c86c49bfb859479302f61a7c778505f8c0b43aaf4153",
-    "publishedAt": "2026-12-16T08:41:34.211Z",
-    "notes": "Tabula One v0.2.83. В расписании стало больше места для занятий. На компьютере дата, переключатель вида и отметка о сохранении собраны в одной строке. Фильтр по статусу находится рядом с периодом календаря. Мастер может создать одноразовую ссылку без адреса и отправить её лично, например в Telegram. Учитель сам укажет email и пароль при регистрации. Приглашения на конкретную почту тоже работают.",
+    "revision": "2026.12.17.1",
+    "sourceCommit": "713964cee63c57a1598a2cf4454bfc07ac47a9c4",
+    "sourceRelease": "v0.2.84",
+    "sourceArchiveSha256": "454c7984b9c8082768739d0475b7e6470e706aa06a069720aca4be507f895e71",
+    "publishedAt": "2026-12-17T17:21:25.799Z",
+    "notes": "Tabula One v0.2.84. Звонок учитывает задержку, потери и паузы в передаче голоса. При длительном сбое приёма приложение повторно запрашивает звук собеседника. В настройках связи видны показатели голоса и доступны действия при эхе. Для речи требуется меньше пропускной способности.",
     "compatibility": {
       "fingerprint": "5efac900c50a2055b725761becf541a163141dda7107f4946d57baaa7e28e3d5",
       "migrations": "8edc1105458913d5051aba3364bfcdaffcf1271055976314d63120971bfab126",
@@ -82,16 +82,27 @@
             "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
             "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
           }
+        },
+        {
+          "revision": "2026.12.16.1",
+          "sourceCommit": "3d90a15fbae9a0b3c4d271dd65434bd6ed18333c",
+          "images": {
+            "app": "sha256:b68ae6ec1379d9e0ab0c37cc3eeb5be526192db1bbbba701f24089017dcb61dc",
+            "public-edge": "sha256:b369dcf9b3230cdcd92bec449c8cef90a1567c6fdaab4168104aab14e79b71d3",
+            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
+            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
+            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
+          }
         }
       ]
     },
     "payload": {
-      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.16.1/tabula-one-update-2026.12.16.1.json.gz",
-      "bytes": 11558136,
-      "sha256": "d2cde915b0f343257d8c8dffd7939253b83ca30f46a798ca01ce9211b0cbc300",
-      "unpackedBytes": 37891006,
+      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.17.1/tabula-one-update-2026.12.17.1.json.gz",
+      "bytes": 11565398,
+      "sha256": "b9037edd8a187a825724a216b36324214bcf98412e70e73f0a15198cc918eacd",
+      "unpackedBytes": 37909070,
       "fileCount": 837
     }
   },
-  "signature": "GcJkCC4Kn+pjUGrWtJ902zfYTyx5dhnGlJMudK+S9BIrOnldeVc/nSfU1RXeSi2grY63SYmMUVenDM5Es8BNAw=="
+  "signature": "2y/T2vOMl0Oo/rbsIZC5GFZDwnTikEMdit8JZzaASO2gax1iH+vfPMcPndlAoV78yHGt1WzmcWu/J7u3xI6cDg=="
 }
