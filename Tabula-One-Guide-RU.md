@@ -1,5 +1,5 @@
 # Tabula One. Руководство пользователя
-Издание для v0.2.84 · На русском языке
+Издание для v0.2.85 · На русском языке
 
 
 <details>
@@ -440,12 +440,12 @@
 Раздел **Установка** подойдёт частному преподавателю, школе или организации, если занятия должны проходить на собственном сайте. Для участия на общем сайте или на уже работающем сайте центра достаточно браузера и выданного доступа.
 
 ### Где получить комплект
-Выберите **Установка** на главной своего сайта или откройте [выпуск v0.2.84 · 2026.12.17.1 на GitHub](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.17.1). В **Assets** лежат [комплект Linux](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.17.1/tabula-one-server-v0.2.84-bundle.1.tar.gz), [файл SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.17.1/tabula-one-server-v0.2.84-bundle.1.tar.gz.sha256), инструкции и исходники. Их можно сохранить на другом устройстве и перенести на сервер. Для скачивания не нужен аккаунт школы.
+Выберите **Установка** на главной своего сайта или откройте [выпуск v0.2.85 · 2026.12.18.1 на GitHub](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.18.1). В **Assets** лежат [комплект Linux](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.1/tabula-one-server-v0.2.85-bundle.1.tar.gz), [файл SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.1/tabula-one-server-v0.2.85-bundle.1.tar.gz.sha256), инструкции и исходники. Их можно сохранить на другом устройстве и перенести на сервер. Для скачивания не нужен аккаунт школы.
 
 ### Какую инструкцию открыть
-- [Руководство пользователя (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.17.1/Tabula-One-Guide-RU.pdf) — этот справочник по аккаунтам, занятиям, заданиям и работе администратора через сайт.
-- [Техническая инструкция (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.17.1/Tabula-One-Install-RU.pdf) — подготовка сервера, установка, создание администратора, обновления и восстановление. Передайте её специалисту, который обслуживает инфраструктуру школы.
-- [Настроить письма через Resend](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.17.1/INSTALL.md#resend) — инструкция для владельца своего сервера. В комплекте тот же раздел открывается в INSTALL.html.
+- [Руководство пользователя (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.1/Tabula-One-Guide-RU.pdf) — этот справочник по аккаунтам, занятиям, заданиям и работе администратора через сайт.
+- [Техническая инструкция (PDF)](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.1/Tabula-One-Install-RU.pdf) — подготовка сервера, установка, создание администратора, обновления и восстановление. Передайте её специалисту, который обслуживает инфраструктуру школы.
+- [Настроить письма через Resend](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.18.1/INSTALL.md#resend) — инструкция для владельца своего сервера. В комплекте тот же раздел открывается в INSTALL.html.
 
 После развёртывания передайте преподавателям адрес собственного сайта. Мастер создаёт персональные приглашения именно там. Кабинеты, материалы, записи и участники относятся к сайту, на котором проходит занятие.
 

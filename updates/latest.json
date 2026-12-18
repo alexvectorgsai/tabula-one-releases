@@ -5,104 +5,26 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.17.1",
-    "sourceCommit": "713964cee63c57a1598a2cf4454bfc07ac47a9c4",
-    "sourceRelease": "v0.2.84",
-    "sourceArchiveSha256": "454c7984b9c8082768739d0475b7e6470e706aa06a069720aca4be507f895e71",
-    "publishedAt": "2026-12-17T17:21:25.799Z",
-    "notes": "Tabula One v0.2.84. Звонок учитывает задержку, потери и паузы в передаче голоса. При длительном сбое приёма приложение повторно запрашивает звук собеседника. В настройках связи видны показатели голоса и доступны действия при эхе. Для речи требуется меньше пропускной способности.",
+    "revision": "2026.12.18.1",
+    "sourceCommit": "e0c9fa93261f8b95339246d69b33de4669b344bb",
+    "sourceRelease": "v0.2.85",
+    "sourceArchiveSha256": "181a1aa6fbafb6a22119f2cc029c4e35006f60a2079227cbb6a0ae7c93354dd3",
+    "publishedAt": "2026-12-18T08:20:08.267Z",
+    "notes": "Tabula One v0.2.85. Улучшено восстановление голоса после обрывов. Приложение проверяет первые звуковые пакеты и повторную публикацию микрофона, сохраняет контроль качества при недоступной отправке отчётов. Клиент LiveKit 2.22.4 и сервер 1.13.10. Для перехода с 0.2.84 и более ранних версий нужен полный комплект с переносом действующей установки по разделу 12. Сохраните резервную копию и не удаляйте прежние данные.",
     "compatibility": {
-      "fingerprint": "5efac900c50a2055b725761becf541a163141dda7107f4946d57baaa7e28e3d5",
+      "fingerprint": "b73f1553c8d0f22e341a873c5a8788e389f38a3e8af831435fe44ff898fc0276",
       "migrations": "8edc1105458913d5051aba3364bfcdaffcf1271055976314d63120971bfab126",
       "migrationCount": 60,
       "rollbackSafe": true,
-      "legacyBases": [
-        {
-          "revision": "2026.12.06.4",
-          "sourceCommit": "a5d53025cabe3a32289c2130657e349bfa560b64",
-          "images": {
-            "app": "sha256:561a3f709f1dc7103dc6f4f28bc3b75edace0bf6122a6ad62b731517968c6be2",
-            "public-edge": "sha256:640773606b19f298f1570989dfd713e6f2caa425f41c7f50bd20e4b69b586455",
-            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
-            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
-            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
-          }
-        },
-        {
-          "revision": "2026.12.07.1",
-          "sourceCommit": "0c4526a3209eb82d67c6a5f116526b069528fb1f",
-          "images": {
-            "app": "sha256:2ad95cfea09b42735ddb0d15e111d2bbcf0efc5a6a6552a7958bf5322bd78e7c",
-            "public-edge": "sha256:87f6c4d9c5ce91cd8a73a14a4c3cf8c929b53ba2af4a4e61e326c35dd5c25252",
-            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
-            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
-            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
-          }
-        },
-        {
-          "revision": "2026.12.07.2",
-          "sourceCommit": "41b6cc5a0a59fae8e4abf1f376ce2e3c03d47813",
-          "images": {
-            "app": "sha256:005aa00feda2cf679da5c1e9489cd6aef969c9de395e71c3663c6b315de503d3",
-            "public-edge": "sha256:c9e8d7c8ec3b2017899422149a1e0f04f65408730c4f2e1d7464d2f5b2af13b2",
-            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
-            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
-            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
-          }
-        },
-        {
-          "revision": "2026.12.12.1",
-          "sourceCommit": "d5272357238b8a13dcc918adf72dc91018dc17aa",
-          "images": {
-            "app": "sha256:9b5b860a745e1b6f641a2f7e203c779ca17de879a5d11812cdf942e93a25bb5b",
-            "public-edge": "sha256:d8be53d9b167f3b3c163365356efaf5cc50fecb46dab5dab995a48376a6bebc3",
-            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
-            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
-            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
-          }
-        },
-        {
-          "revision": "2026.12.15.1",
-          "sourceCommit": "1edd03f0b53ebd2256e98ceebf6cd2ddea37f6f8",
-          "images": {
-            "app": "sha256:e8769c2a3fcbe0700530bf0ee613842af8280a8400893ff7e5bad5e7fa555a01",
-            "public-edge": "sha256:8b01a27148708965c322dfb3a044a7f36aaf6e46f0dbf14d8c56f851844136bd",
-            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
-            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
-            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
-          }
-        },
-        {
-          "revision": "2026.12.15.2",
-          "sourceCommit": "c52d4b83f46220f3c9d32d6044eef97f221d5215",
-          "images": {
-            "app": "sha256:6ad2118e9a8eb96b0344af9f6f2b17542b13e5fb6ba891634f0641fad5987025",
-            "public-edge": "sha256:184d4e69887271a8ec41e896bfb60df99365152910098c959fb433ff143d27e5",
-            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
-            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
-            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
-          }
-        },
-        {
-          "revision": "2026.12.16.1",
-          "sourceCommit": "3d90a15fbae9a0b3c4d271dd65434bd6ed18333c",
-          "images": {
-            "app": "sha256:b68ae6ec1379d9e0ab0c37cc3eeb5be526192db1bbbba701f24089017dcb61dc",
-            "public-edge": "sha256:b369dcf9b3230cdcd92bec449c8cef90a1567c6fdaab4168104aab14e79b71d3",
-            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
-            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
-            "livekit": "sha256:2e1af05fbc12d26572cc9df34c2316bd50ac424150fbc21caa3c4401270f920b"
-          }
-        }
-      ]
+      "legacyBases": []
     },
     "payload": {
-      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.17.1/tabula-one-update-2026.12.17.1.json.gz",
-      "bytes": 11565398,
-      "sha256": "b9037edd8a187a825724a216b36324214bcf98412e70e73f0a15198cc918eacd",
-      "unpackedBytes": 37909070,
+      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.1/tabula-one-update-2026.12.18.1.json.gz",
+      "bytes": 11586530,
+      "sha256": "cb1d40f70314d59aa1d705e35e29e9495db9e7c565fbcf10db26cdd5ba73807a",
+      "unpackedBytes": 37953510,
       "fileCount": 837
     }
   },
-  "signature": "2y/T2vOMl0Oo/rbsIZC5GFZDwnTikEMdit8JZzaASO2gax1iH+vfPMcPndlAoV78yHGt1WzmcWu/J7u3xI6cDg=="
+  "signature": "xSMQwe0GeJaKSyhuA3yvwKEWUWd3KL+JIgjB2I64vwAcrTwbmsUEgaH/5RkqP4Yl0QKxNkNLJ7Qz5FW2uKpXDw=="
 }
