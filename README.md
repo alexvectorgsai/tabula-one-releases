@@ -1,18 +1,18 @@
-# Tabula One v0.2.86
+# Tabula One v0.2.87
 
-**Обновление работающего сервера.** В выпуске 2026.12.18.2 меняется LiveKit. Используйте [полный комплект с сохранением установки](UPDATE.md#full-bundle). Не запускайте повторную настройку и не удаляйте тома.
+**Обновление работающего сервера.** В выпуске 2026.12.18.3 меняется LiveKit. Используйте [полный комплект с сохранением установки](UPDATE.md#full-bundle). Не запускайте повторную настройку и не удаляйте тома.
 
 Tabula One — онлайн-класс с видеосвязью, доской и работой в PDF. Частный преподаватель может установить его на своём сервере и приглашать учеников по ссылке. Учебный центр устанавливает тот же комплект и создаёт отдельные кабинеты для преподавателей. Учителям и ученикам для занятий нужен браузер.
 
-**[Пошаговая установка на новом сервере](INSTALL.md#requirements)** · **[Скачать полный установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.2/tabula-one-server-v0.2.86-bundle.1.tar.gz)** · **[Скачать его SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.2/tabula-one-server-v0.2.86-bundle.1.tar.gz.sha256)**
+**[Пошаговая установка на новом сервере](INSTALL.md#requirements)** · **[Скачать полный установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.3/tabula-one-server-v0.2.87-bundle.1.tar.gz)** · **[Скачать его SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.3/tabula-one-server-v0.2.87-bundle.1.tar.gz.sha256)**
 
 ## Интерактивные руководства на русском языке
 
-**[Руководство пользователя](Tabula-One-Guide-RU.pdf)** · [Скачать PDF](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.2/Tabula-One-Guide-RU.pdf)
+**[Руководство пользователя](Tabula-One-Guide-RU.pdf)** · [Скачать PDF](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.3/Tabula-One-Guide-RU.pdf)
 
 Как получить доступ, провести урок, работать с доской и PDF, выдать домашнее задание и посмотреть запись.
 
-**[Руководство администратора](Tabula-One-Install-RU.pdf)** · [Скачать PDF](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.2/Tabula-One-Install-RU.pdf)
+**[Руководство администратора](Tabula-One-Install-RU.pdf)** · [Скачать PDF](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.3/Tabula-One-Install-RU.pdf)
 
 Как установить Tabula One, настроить сервер, создать кабинеты, сделать резервную копию и обновить систему.
 
@@ -21,11 +21,11 @@ Tabula One — онлайн-класс с видеосвязью, доской �
 ## Первая установка
 
 1. Подготовьте сервер Linux x86_64 с постоянным публичным IPv4, SSH-доступом, Docker Engine и плагином Compose версии 2.24.4 или выше. Понадобятся домен и три DNS-имени для сайта, медиасервера и TURN. В инструкции есть [подготовка чистой Ubuntu Server 24.04](INSTALL.md#ubuntu) и [настройка DNS и портов](INSTALL.md#network).
-2. Скачайте установщик и файл суммы в одну папку на сервере. Оба файла доступны без учётной записи GitHub. Нужный архив называется **`tabula-one-server-v0.2.86-bundle.1.tar.gz`**. Внутри находятся команда `./tabula`, пять готовых образов Docker и инструкции. [Проверка суммы и распаковка в новую папку](INSTALL.md#release-files).
+2. Скачайте установщик и файл суммы в одну папку на сервере. Оба файла доступны без учётной записи GitHub. Нужный архив называется **`tabula-one-server-v0.2.87-bundle.1.tar.gz`**. Внутри находятся команда `./tabula`, пять готовых образов Docker и инструкции. [Проверка суммы и распаковка в новую папку](INSTALL.md#release-files).
 3. По инструкции [задайте свои домены и адрес сервера](INSTALL.md#configuration), [запустите площадку](INSTALL.md#first-start) и [создайте кабинеты](INSTALL.md#first-lesson). Для частных занятий заведите себе администратора и отдельного преподавателя. Для центра заведите преподавателям персональные кабинеты.
 4. Откройте собственный сайт как преподаватель, начните пробный урок и отправьте ученику ссылку. Почта понадобится для приглашений преподавателей по email и восстановления паролей. Её можно подключить после первого урока. [Настройка почты через Resend](INSTALL.md#resend).
 
-**Как выбрать архив на GitHub.** Зелёная кнопка **Code → Download ZIP** и автоматические **Source code (zip / tar.gz)** внизу страницы выпуска скачивают документацию и файлы публичного репозитория. Для установки используйте указанный выше файл с `bundle.1` в имени. Для разработки отдельно опубликованы [исходники самого приложения](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.2/tabula-one-server-v0.2.86-source.1.tar.gz).
+**Как выбрать архив на GitHub.** Зелёная кнопка **Code → Download ZIP** и автоматические **Source code (zip / tar.gz)** внизу страницы выпуска скачивают документацию и файлы публичного репозитория. Для установки используйте указанный выше файл с `bundle.1` в имени. Для разработки отдельно опубликованы [исходники самого приложения](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.3/tabula-one-server-v0.2.87-source.1.tar.gz).
 
 ## Если школа уже работает
 
@@ -34,4 +34,4 @@ Tabula One — онлайн-класс с видеосвязью, доской �
 ## Управление сервером и файлы выпуска
 
 - [Управление установленным сервером](ADMIN-README-RU.md) — задачи администратора после запуска.
-- [Все файлы ревизии 2026.12.18.2](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.18.2) · [Контрольные суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.2/SHA256SUMS) · [Лицензия MIT](LICENSE).
+- [Все файлы ревизии 2026.12.18.3](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.18.3) · [Контрольные суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.3/SHA256SUMS) · [Лицензия MIT](LICENSE).

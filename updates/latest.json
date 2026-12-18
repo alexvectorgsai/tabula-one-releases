@@ -5,12 +5,12 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.18.2",
-    "sourceCommit": "82e8ea157a11a19c915f4b5dbb5a92e9b0e9dfd8",
-    "sourceRelease": "v0.2.86",
-    "sourceArchiveSha256": "859469e544a16348f76b40557a5e2dea896f3e72f5a78de758f95b87646b9fe4",
-    "publishedAt": "2026-12-18T09:42:12.358Z",
-    "notes": "Tabula One v0.2.86. Добавлены отметки задержки и искажения звука, хронология обрывов и сведения о потерях за интервал. В настройках можно сравнить оценки Tabula One и LiveKit. Диагностика не записывает речь. С v0.2.85 доступно штатное обновление. Для перехода с v0.2.84 сначала используйте подписанный перенос на v0.2.85 по инструкции.",
+    "revision": "2026.12.18.3",
+    "sourceCommit": "fb8f4074d3252bdc733de9dc1dbc8c8632f9a735",
+    "sourceRelease": "v0.2.87",
+    "sourceArchiveSha256": "90a70692233c05aa21312892b11f71abec646967c0d3a33c94accf3b831a5866",
+    "publishedAt": "2026-12-18T12:21:47.107Z",
+    "notes": "Tabula One v0.2.87. Перед входом можно послушать свой голос и попробовать резервный маршрут. При проблемах со звуком снижается нагрузка видео. Ученик может приостановить камеры, сохранив звук и демонстрацию. В записи видны возможные пропуски звука. Администратор может скрыть таймер и индикатор говорящего. С версий 0.2.85 и 0.2.86 обновление доступно через панель. С версии 0.2.84 сначала выполните переход на 0.2.85 по инструкции.",
     "compatibility": {
       "fingerprint": "b73f1553c8d0f22e341a873c5a8788e389f38a3e8af831435fe44ff898fc0276",
       "migrations": "8edc1105458913d5051aba3364bfcdaffcf1271055976314d63120971bfab126",
@@ -27,16 +27,27 @@
             "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
             "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
           }
+        },
+        {
+          "revision": "2026.12.18.2",
+          "sourceCommit": "82e8ea157a11a19c915f4b5dbb5a92e9b0e9dfd8",
+          "images": {
+            "app": "sha256:3a6a896f16434685c55c43ebee134b4eb68a361a04cf950522e329b0089d45f7",
+            "public-edge": "sha256:736cfb95cd30a7995893ec24cb4428b63b37bc2bfd7d8044448effaa85e406b5",
+            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
+            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
+            "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
+          }
         }
       ]
     },
     "payload": {
-      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.2/tabula-one-update-2026.12.18.2.json.gz",
-      "bytes": 12317313,
-      "sha256": "de74b845b0a65d8ba8dcc5a50af1495964127a735103dec611e8b67ff677fdb6",
-      "unpackedBytes": 40371691,
-      "fileCount": 860
+      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.18.3/tabula-one-update-2026.12.18.3.json.gz",
+      "bytes": 11618008,
+      "sha256": "7656783bdd1ada79ba06ccec340385abf66111d306932196f076d378fc90ad7f",
+      "unpackedBytes": 38064224,
+      "fileCount": 843
     }
   },
-  "signature": "ultnjbp3si3vAnTmdKI70Uod4Y2e0CSvHurWphWigEji2m0SrtcYV1MS3cOU1et5e8iCAleS4Ig5yHIO4OKlDQ=="
+  "signature": "Y4aTPwZj/dzb2119okQwrNY4UeEqmuWPQTRxjRPS0oIbm3pkS1tCtzsr9wCA3o3Y9dmYzqY8b1BP+T055dZ+CQ=="
 }
