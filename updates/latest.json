@@ -5,12 +5,12 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.19.1",
-    "sourceCommit": "52d7fc5a98e76496ccee0ace3bd2dd7995e38a9d",
-    "sourceRelease": "v0.2.89",
-    "sourceArchiveSha256": "6b82df1762d8690819102bf7ef43a0603c35cc6336cf79b6b8dc5e470c9887f4",
-    "publishedAt": "2026-12-19T13:34:57.648Z",
-    "notes": "Tabula One v0.2.89. В группе от пяти участников имена и значки микрофона и камеры видны на компактных карточках в два столбца. В свёрнутом чате отображается число новых сообщений. Курсор ученика виден другим участникам только с разрешением на рисование. На телефоне подсказка левой панели закрывается сразу после нажатия, а поле чата вмещает обе строки подсказки. С версий 0.2.85–0.2.88 можно обновиться через панель администратора. С версии 0.2.84 сначала перейдите на 0.2.85 по инструкции.",
+    "revision": "2026.12.19.2",
+    "sourceCommit": "49e29fd2d393f3ad0a87948910315900bfdd91d8",
+    "sourceRelease": "v0.2.90",
+    "sourceArchiveSha256": "b2aa2b1fe3d156b646b3c3c20d6d18af9dcbe879aa207505e60d873c2c837b55",
+    "publishedAt": "2026-12-19T18:43:22.869Z",
+    "notes": "Tabula One v0.2.90. Исправили выбор ответа касанием, список подключённых учеников в ответах, лайки в чате и закрытие меню реакций. После редактирования поля сохраняется выбранный инструмент. Доска экономнее использует память при масштабировании. Звонок ждёт возвращения сети до 90 секунд, а при остановке отдельного плеера доступна кнопка «Включить звук». Журнал звонка сжимается без потери событий. Перед откатом выгрузите новые отчёты в ZIP. С версий 0.2.85–0.2.89 можно обновиться через панель администратора. С версии 0.2.84 сначала перейдите на 0.2.85 по инструкции.",
     "compatibility": {
       "fingerprint": "b73f1553c8d0f22e341a873c5a8788e389f38a3e8af831435fe44ff898fc0276",
       "migrations": "8edc1105458913d5051aba3364bfcdaffcf1271055976314d63120971bfab126",
@@ -60,16 +60,27 @@
             "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
             "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
           }
+        },
+        {
+          "revision": "2026.12.19.1",
+          "sourceCommit": "52d7fc5a98e76496ccee0ace3bd2dd7995e38a9d",
+          "images": {
+            "app": "sha256:43b8fd272649c54652288266d3782a61229e671eb6fc2be2f59f7177a08a9c3f",
+            "public-edge": "sha256:4e1f9490d67d052474b5f18e017c3ddad94644c0e1631845dbf4c5d18bebfdd8",
+            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
+            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
+            "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
+          }
         }
       ]
     },
     "payload": {
-      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.19.1/tabula-one-update-2026.12.19.1.json.gz",
-      "bytes": 11619092,
-      "sha256": "ece04c0e3ef91e3e256e661da31ec7b880813860cc4dd9bb598de0bf8dbe02f4",
-      "unpackedBytes": 38067108,
+      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.19.2/tabula-one-update-2026.12.19.2.json.gz",
+      "bytes": 11622815,
+      "sha256": "80ea0f114fa3c6c77bb7a220f08b3fc2b60958b27b7cf49d9f2d8efb96792aed",
+      "unpackedBytes": 38077028,
       "fileCount": 843
     }
   },
-  "signature": "C1h8V/YLnBSoImyWuxmOj8d8fheMGrRry1K1EbySvlZcTa1sVO2zmYcVzK9HomQ4MN5VY5KzcZ8r0BVysjBKCg=="
+  "signature": "pEZpt6Ex19IKj3YkRpGjEsuV2768fqFGfpF0Kersl6V5A1dgZjiItW1RY6LeRBFeJ1o1wCWBJsIVt3zjccfYDw=="
 }
