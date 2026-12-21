@@ -5,12 +5,12 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.20.3",
-    "sourceCommit": "f57a2fc2782e63b74f59f8800ab49c91ec456031",
-    "sourceRelease": "v0.2.92",
-    "sourceArchiveSha256": "cc057123938f64e62a0533b56abc11a8cef173f755485e09ebeb96de4979fae4",
-    "publishedAt": "2026-12-20T17:41:57.158Z",
-    "notes": "Tabula One v0.2.92. При просмотре демонстрации на телефоне панель масштаба и полноэкранного режима остаётся справа внизу у ученика и преподавателя. Завершите уроки и сделайте резервную копию перед обновлением.",
+    "revision": "2026.12.21.3",
+    "sourceCommit": "42447e0f15769a0c36f06444f7c2527f42ccd595",
+    "sourceRelease": "v0.2.93",
+    "sourceArchiveSha256": "a7cdc221c5a91612511dec0c34fc4189b61005519172a124655cb2812a01c1ae",
+    "publishedAt": "2026-12-21T14:16:35.007Z",
+    "notes": "Tabula One v0.2.93. Индивидуальные ответы на PDF и доске, индикаторы микрофона и качества связи, закрытие настроек повторным нажатием и быстрый выбор PDF. Перед обновлением завершите уроки и сделайте резервную копию.",
     "compatibility": {
       "fingerprint": "b73f1553c8d0f22e341a873c5a8788e389f38a3e8af831435fe44ff898fc0276",
       "migrations": "8edc1105458913d5051aba3364bfcdaffcf1271055976314d63120971bfab126",
@@ -104,16 +104,38 @@
             "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
             "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
           }
+        },
+        {
+          "revision": "2026.12.20.3",
+          "sourceCommit": "f57a2fc2782e63b74f59f8800ab49c91ec456031",
+          "images": {
+            "app": "sha256:94156d48b0b9d8e6f8f7d9fe0fdd4fc2dab3e5346b3d6e0ccfbcc228e10414c6",
+            "public-edge": "sha256:f9ee74fcb6b71c17beac896f1858753919ea5954890609ac52cdfc04fd254ab5",
+            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
+            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
+            "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
+          }
+        },
+        {
+          "revision": "2026.12.21.2",
+          "sourceCommit": "59a540c35f84e10327f8c51fe4386d29bdefa75e",
+          "images": {
+            "app": "sha256:94156d48b0b9d8e6f8f7d9fe0fdd4fc2dab3e5346b3d6e0ccfbcc228e10414c6",
+            "public-edge": "sha256:f9ee74fcb6b71c17beac896f1858753919ea5954890609ac52cdfc04fd254ab5",
+            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
+            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
+            "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
+          }
         }
       ]
     },
     "payload": {
-      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.20.3/tabula-one-update-2026.12.20.3.json.gz",
-      "bytes": 11652685,
-      "sha256": "18328b95ac5d433ede645eba0e69640b14f48302e1d2c757a7d488f1267ef1d2",
-      "unpackedBytes": 38224643,
+      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.21.3/tabula-one-update-2026.12.21.3.json.gz",
+      "bytes": 11653411,
+      "sha256": "5daa5cba3c13c784b4a37985d56abcc1968352fc7b314e3852c29ef191748383",
+      "unpackedBytes": 38233601,
       "fileCount": 843
     }
   },
-  "signature": "ppYhx9usygLfLn6GVXJ+MJgNAnYLVmugmIBJZxRELOFoMG1oYnJdN/2MTLmRJlcJMobwNJaEyPTaIlT3PHOpCw=="
+  "signature": "YHsxVHspi6143j5S6ZqpYiP/JTFe+5QxasI8+RTuYhoM+6vp62gD5DeP4IFJ9LoQY3k7iZ8Jm8AQwSXnDmh8CQ=="
 }
