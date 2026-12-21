@@ -5,12 +5,12 @@
     "product": "tabula-one-server",
     "protocol": 1,
     "platform": "linux/amd64",
-    "revision": "2026.12.20.1",
-    "sourceCommit": "550c7d70178d3fe863880e3101d2440f6dbf06b8",
-    "sourceRelease": "v0.2.91",
-    "sourceArchiveSha256": "8623c9ca675aea4594dace9a8508fb7a8ddc9f300cfb769ee8f00fad63ac6b83",
-    "publishedAt": "2026-12-19T21:45:45.978Z",
-    "notes": "Tabula One v0.2.91. При устойчивой потере звука добавлен переход на резервный маршрут. У слушающего ученика он возможен автоматически, у учителя и при включённом микрофоне или камере — вручную. Переход прервёт связь на несколько секунд и выключит камеру и микрофон. Доработано восстановление отдельного голоса. Видны предупреждения на карточках, уровни отправки и приёма, настройки обработки речи. Для отметки искажения можно выбрать участника. Обновление через панель доступно с 0.2.85–0.2.90. С 0.2.84 сначала перейдите на 0.2.85. Перед откатом выгрузите отчёты в ZIP.",
+    "revision": "2026.12.20.3",
+    "sourceCommit": "f57a2fc2782e63b74f59f8800ab49c91ec456031",
+    "sourceRelease": "v0.2.92",
+    "sourceArchiveSha256": "cc057123938f64e62a0533b56abc11a8cef173f755485e09ebeb96de4979fae4",
+    "publishedAt": "2026-12-20T17:41:57.158Z",
+    "notes": "Tabula One v0.2.92. При просмотре демонстрации на телефоне панель масштаба и полноэкранного режима остаётся справа внизу у ученика и преподавателя. Завершите уроки и сделайте резервную копию перед обновлением.",
     "compatibility": {
       "fingerprint": "b73f1553c8d0f22e341a873c5a8788e389f38a3e8af831435fe44ff898fc0276",
       "migrations": "8edc1105458913d5051aba3364bfcdaffcf1271055976314d63120971bfab126",
@@ -82,16 +82,38 @@
             "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
             "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
           }
+        },
+        {
+          "revision": "2026.12.20.1",
+          "sourceCommit": "550c7d70178d3fe863880e3101d2440f6dbf06b8",
+          "images": {
+            "app": "sha256:aed9892a422ee3648f0115978b8d31e6591ec8c7dd3396f1bc8af660bf524ddc",
+            "public-edge": "sha256:efd51d0da02041b4500c73386d027e2b6925ae702a1baebee5b5ccb39e038c42",
+            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
+            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
+            "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
+          }
+        },
+        {
+          "revision": "2026.12.20.2",
+          "sourceCommit": "aefd14f58e50e2b603bedbf2be6d365f9edcc39e",
+          "images": {
+            "app": "sha256:f8ff6654250913caa2eb75bb86162a3d6c28a9606d49538a2e2f58305b9cef96",
+            "public-edge": "sha256:4a7ffee92d49d6aa35e618d1d29ca08614b5fe1ad64cc9986de3e9076c2bb23e",
+            "postgres": "sha256:8d6ed4b5a1f44557313cab42a8951c53d1b86ccc899266bcee2ee1ee84076c14",
+            "storage": "sha256:5eda3acb72a0b6c3432233d19b07dffabd9ee7eb93be90031bae75e4b81e6324",
+            "livekit": "sha256:818b3f378abba97c23b7be81d7917e4ee69eb629a3388e8a6a892d5c3da1c0d3"
+          }
         }
       ]
     },
     "payload": {
-      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.20.1/tabula-one-update-2026.12.20.1.json.gz",
-      "bytes": 11629359,
-      "sha256": "5635112529f1522a0e5141ab0c9a514c5430e3357342f2953b622a3cf143eef1",
-      "unpackedBytes": 38098268,
+      "url": "https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.20.3/tabula-one-update-2026.12.20.3.json.gz",
+      "bytes": 11652685,
+      "sha256": "18328b95ac5d433ede645eba0e69640b14f48302e1d2c757a7d488f1267ef1d2",
+      "unpackedBytes": 38224643,
       "fileCount": 843
     }
   },
-  "signature": "NMHxAe5vnDbGaL4mkDi7rDiPrr84CoFcBfECdVTBjIKiquxsDpRvQK6EEfi0O/zGHNbba86yxq23C4LpR7uSBg=="
+  "signature": "ppYhx9usygLfLn6GVXJ+MJgNAnYLVmugmIBJZxRELOFoMG1oYnJdN/2MTLmRJlcJMobwNJaEyPTaIlT3PHOpCw=="
 }
