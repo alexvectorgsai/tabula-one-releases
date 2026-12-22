@@ -14,7 +14,7 @@ Linux-образов и контрольные суммы находятся в 
 | Caddy                                  | 2.10.2                                     | <https://github.com/caddyserver/caddy/tree/v2.10.2>                               |
 | caddy-l4                               | `206d6b05731550ca7ccd8eb8579a7d3920849f6e` | <https://github.com/mholt/caddy-l4/tree/206d6b05731550ca7ccd8eb8579a7d3920849f6e> |
 | FFmpeg, Poppler и системные библиотеки | Реальные версии в `app.json`               | <https://sources.debian.org/>                                                     |
-| JS-зависимости                         | Lockfile исходников v0.2.94                    | Метаданные и тексты в JSON-уведомлениях                                           |
+| JS-зависимости                         | Lockfile исходников v0.2.95                    | Метаданные и тексты в JSON-уведомлениях                                           |
 
 ## Уведомления и исходники
 
