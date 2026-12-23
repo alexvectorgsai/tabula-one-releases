@@ -1,17 +1,17 @@
-# Tabula One v0.2.95
+# Tabula One v0.2.96
 
-**Установочный комплект 2026.12.22.2 · Linux x86_64**
+**Установочный комплект 2026.12.23.1 · Linux x86_64**
 
-**[Скачать установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.22.2/tabula-one-server-v0.2.95-bundle.2026122202.tar.gz)** · [Скачать SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.22.2/tabula-one-server-v0.2.95-bundle.2026122202.tar.gz.sha256)
+**[Скачать установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.23.1/tabula-one-server-v0.2.96-bundle.2026122301.tar.gz)** · [Скачать SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.23.1/tabula-one-server-v0.2.96-bundle.2026122301.tar.gz.sha256)
 
-[Пошаговая инструкция](INSTALL.md) · [Полное руководство в PDF](Tabula-One-Install-RU.pdf) · [Краткая памятка по обоим режимам](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.22.2/Tabula-One-Setup-Two-Modes-RU.pdf)
+[Пошаговая инструкция](INSTALL.md) · [Полное руководство в PDF](Tabula-One-Install-RU.pdf) · [Краткая памятка по обоим режимам](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.23.1/Tabula-One-Setup-Two-Modes-RU.pdf)
 
 Один архив содержит пять готовых образов Docker и мастер установки на русском языке. Для входа в класс учителю и ученику нужен браузер. Файлы, кабинеты и резервные копии остаются на сервере владельца.
 
 ## Первая установка
 
 1. Подготовьте [Linux, Docker и Compose от 2.24.4](INSTALL.md#requirements), три новых имени DNS и доступ администратора к сети.
-2. Скачайте архив `tabula-one-server-v0.2.95-bundle.2026122202.tar.gz` и его файл `.sha256` по ссылкам выше. Их можно получить без учётной записи GitHub. Кнопка Code → Download ZIP содержит файлы репозитория. Для установки нужен полный архив с образами.
+2. Скачайте архив `tabula-one-server-v0.2.96-bundle.2026122301.tar.gz` и его файл `.sha256` по ссылкам выше. Их можно получить без учётной записи GitHub. Кнопка Code → Download ZIP содержит файлы репозитория. Для установки нужен полный архив с образами.
 3. [Проверьте сумму, распакуйте архив в пустой каталог и загрузите образы](INSTALL.md#release-files). Затем запустите `./tabula configure` в терминале и выберите один режим.
 
 | Режим | Как выбрать | Что проверить |
@@ -24,13 +24,13 @@
 
 ## Действующая установка
 
-Полный комплект и подписанное обновление приложения имеют версию 2026.12.22.2. На совместимых серверах v0.2.85–v0.2.94 проверьте обновления в панели администратора. Обновление сохраняет действующую сетевую конфигурацию. Для новой установки выберите один из двух режимов в мастере.
+Полный комплект и подписанное обновление приложения имеют версию 2026.12.23.1. На совместимых серверах v0.2.85–v0.2.95 проверьте обновления в панели администратора. Обновление сохраняет действующую сетевую конфигурацию. Для новой установки выберите один из двух режимов в мастере.
 
 Перед изменениями сделайте [резервную копию](INSTALL.md#backup). Для смены режима сети нужна отдельная установка с новым именем проекта. Не запускайте мастер повторно поверх действующего каталога.
 
 ## Материалы выпуска
 
-- [Инструкция в браузере](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.22.2/INSTALL.html) · [Руководство пользователя](Tabula-One-Guide-RU.pdf) · [Почта](INSTALL.md#resend)
+- [Инструкция в браузере](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.23.1/INSTALL.html) · [Руководство пользователя](Tabula-One-Guide-RU.pdf) · [Почта](INSTALL.md#resend)
 - [Администрирование и диагностика](ADMIN-README-RU.md) · [Обновление](UPDATE.md) · [Техническая справка](TECHNICAL.md)
-- [Изменения](CHANGES.md) · [Все файлы выпуска](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.22.2) · [Контрольные суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.22.2/SHA256SUMS)
-- [Исходники приложения и установщика](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.22.2/tabula-one-server-v0.2.95-source.2026122202.tar.gz) · [Компоненты](SOURCES.md) · [Лицензия MIT](LICENSE)
+- [Изменения](CHANGES.md) · [Все файлы выпуска](https://github.com/alexvectorgsai/tabula-one-releases/releases/tag/server-2026.12.23.1) · [Контрольные суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.23.1/SHA256SUMS)
+- [Исходники приложения и установщика](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.23.1/tabula-one-server-v0.2.96-source.2026122301.tar.gz) · [Компоненты](SOURCES.md) · [Лицензия MIT](LICENSE)
