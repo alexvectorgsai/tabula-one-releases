@@ -1,8 +1,18 @@
-# Tabula One v0.2.101 · 2026.12.24.1
+# Tabula One v0.2.102 · 2026.12.24.2
 
-**[Скачать установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.1/tabula-one-server-v0.2.101-bundle.2026122401.tar.gz)** · [Скачать SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.1/tabula-one-server-v0.2.101-bundle.2026122401.tar.gz.sha256)
+**[Скачать установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/tabula-one-server-v0.2.102-bundle.2026122402.tar.gz)** · [Скачать SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/tabula-one-server-v0.2.102-bundle.2026122402.tar.gz.sha256)
 
 Обновление включает все пропущенные исправления приложения. Устанавливать версии по очереди не нужно. В старой панели найдите свою ревизию и прочитайте разделы выше неё. Если установлена 2026.12.18.1, прочитайте весь список. В новой панели отбор автоматический. Перед установкой проверьте резервную копию и завершите занятия и записи.
+
+
+
+v0.2.102 · 2026.12.24.2 · Совместная правка ответов на индивидуальном уроке
+
+Было — учитель видел сочинение ученика, но при нажатии на поле открывался личный вариант учителя. При завершении ввода кнопка переключения могла сместиться под указателем.
+
+Что сделали — связали редактирование с выбранным листом на PDF и доске. Сервер проверяет состав комнаты и исходный ответ перед сохранением. Переключатель закрепили у края панели.
+
+Стало — когда в комнате один ученик, учитель может исправить начало письма, пока ученик дописывает конец. Независимые правки объединяются. При конфликте второй автор может скопировать свой черновик. «Мои ответы» открывает отдельный вариант учителя, «Ответы ученика» возвращает к работе ученика. При входе второго ученика совместная правка личного листа отключается. Сохранённые ответы остаются у своих авторов.
 
 
 
@@ -181,4 +191,4 @@ v0.2.86 · 2026.12.18.2 · Журнал связи
 
 
 Начало истории · 2026.12.18.1
-[Инструкция](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.24.1/INSTALL.md) · [Памятка с двумя схемами](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.1/Tabula-One-Setup-Two-Modes-RU.pdf) · [Полное руководство администратора](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.1/Tabula-One-Install-RU.pdf) · [Руководство преподавателя](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.1/Tabula-One-Guide-RU.pdf) · [Исходники](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.1/tabula-one-server-v0.2.101-source.2026122401.tar.gz) · [Суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.1/SHA256SUMS)
+[Инструкция](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.24.2/INSTALL.md) · [Памятка с двумя схемами](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/Tabula-One-Setup-Two-Modes-RU.pdf) · [Полное руководство администратора](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/Tabula-One-Install-RU.pdf) · [Руководство преподавателя](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/Tabula-One-Guide-RU.pdf) · [Исходники](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/tabula-one-server-v0.2.102-source.2026122402.tar.gz) · [Суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/SHA256SUMS)
