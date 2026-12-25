@@ -1,8 +1,18 @@
-# Tabula One v0.2.102 · 2026.12.24.2
+# Tabula One v0.2.103 · 2026.12.25.1
 
-**[Скачать установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/tabula-one-server-v0.2.102-bundle.2026122402.tar.gz)** · [Скачать SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/tabula-one-server-v0.2.102-bundle.2026122402.tar.gz.sha256)
+**[Скачать установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/tabula-one-server-v0.2.103-bundle.2026122501.tar.gz)** · [Скачать SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/tabula-one-server-v0.2.103-bundle.2026122501.tar.gz.sha256)
 
 Обновление включает все пропущенные исправления приложения. Устанавливать версии по очереди не нужно. В старой панели найдите свою ревизию и прочитайте разделы выше неё. Если установлена 2026.12.18.1, прочитайте весь список. В новой панели отбор автоматический. Перед установкой проверьте резервную копию и завершите занятия и записи.
+
+
+
+v0.2.103 · 2026.12.25.1 · Звук в обе стороны
+
+Было — по одному значку было непонятно, у кого прерывался голос. В Safari после входа или возврата могла остаться тишина.
+
+Что сделали — разделили приём речи у учителя и ученика, уточнили оценку кратких сбоев и добавили повторный запуск звука.
+
+Стало — наведите на связь или коснитесь значка. Видно каждое направление. Разовый скачок отмечается отдельно, серьёзные потери сразу. В отчёте есть потери и компенсация по направлениям. Если браузер требует касания, нажмите «Включить звук».
 
 
 
@@ -191,4 +201,4 @@ v0.2.86 · 2026.12.18.2 · Журнал связи
 
 
 Начало истории · 2026.12.18.1
-[Инструкция](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.24.2/INSTALL.md) · [Памятка с двумя схемами](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/Tabula-One-Setup-Two-Modes-RU.pdf) · [Полное руководство администратора](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/Tabula-One-Install-RU.pdf) · [Руководство преподавателя](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/Tabula-One-Guide-RU.pdf) · [Исходники](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/tabula-one-server-v0.2.102-source.2026122402.tar.gz) · [Суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.24.2/SHA256SUMS)
+[Инструкция](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.25.1/INSTALL.md) · [Памятка с двумя схемами](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/Tabula-One-Setup-Two-Modes-RU.pdf) · [Полное руководство администратора](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/Tabula-One-Install-RU.pdf) · [Руководство преподавателя](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/Tabula-One-Guide-RU.pdf) · [Исходники](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/tabula-one-server-v0.2.103-source.2026122501.tar.gz) · [Суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/SHA256SUMS)
