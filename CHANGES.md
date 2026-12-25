@@ -1,8 +1,26 @@
-# Tabula One v0.2.103 · 2026.12.25.1
+# Tabula One v0.2.104 · 2026.12.25.2
 
-**[Скачать установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/tabula-one-server-v0.2.103-bundle.2026122501.tar.gz)** · [Скачать SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/tabula-one-server-v0.2.103-bundle.2026122501.tar.gz.sha256)
+**[Скачать установщик Linux x86_64](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.2/tabula-one-server-v0.2.104-bundle.2026122502.tar.gz)** · [Скачать SHA-256](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.2/tabula-one-server-v0.2.104-bundle.2026122502.tar.gz.sha256)
 
 Обновление включает все пропущенные исправления приложения. Устанавливать версии по очереди не нужно. В старой панели найдите свою ревизию и прочитайте разделы выше неё. Если установлена 2026.12.18.1, прочитайте весь список. В новой панели отбор автоматический. Перед установкой проверьте резервную копию и завершите занятия и записи.
+
+
+
+v0.2.104 · 2026.12.25.2 · Пауза плеера и чат в полноэкранном режиме
+
+Было — после нажатия паузы встроенное аудио или видео могло играть ещё полсекунды и дольше. Ученик успевал услышать часть следующей фразы.
+
+Что сделали — плеер учителя останавливается при нажатии и отправляет позицию. Сервер передаёт подтверждённую паузу ученикам вместе с позицией без дополнительного запроса.
+
+Стало — пауза у учителя срабатывает сразу. У ученика воспроизведение останавливается при получении команды. Время доставки зависит от сети.
+
+
+
+Было — после повторного открытия узкой левой панели в режиме F11 в пустом поле чата могла появляться лишняя прокрутка.
+
+Что сделали — сохранили ширину содержимого при сворачивании панели и уменьшили подсказку в узком поле.
+
+Стало — при открытии панели сохраняются переносы строк и место чтения. Пустое поле помещается целиком, длинные сообщения и историю можно прокручивать.
 
 
 
@@ -201,4 +219,4 @@ v0.2.86 · 2026.12.18.2 · Журнал связи
 
 
 Начало истории · 2026.12.18.1
-[Инструкция](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.25.1/INSTALL.md) · [Памятка с двумя схемами](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/Tabula-One-Setup-Two-Modes-RU.pdf) · [Полное руководство администратора](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/Tabula-One-Install-RU.pdf) · [Руководство преподавателя](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/Tabula-One-Guide-RU.pdf) · [Исходники](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/tabula-one-server-v0.2.103-source.2026122501.tar.gz) · [Суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.1/SHA256SUMS)
+[Инструкция](https://github.com/alexvectorgsai/tabula-one-releases/blob/server-2026.12.25.2/INSTALL.md) · [Памятка с двумя схемами](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.2/Tabula-One-Setup-Two-Modes-RU.pdf) · [Полное руководство администратора](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.2/Tabula-One-Install-RU.pdf) · [Руководство преподавателя](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.2/Tabula-One-Guide-RU.pdf) · [Исходники](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.2/tabula-one-server-v0.2.104-source.2026122502.tar.gz) · [Суммы](https://github.com/alexvectorgsai/tabula-one-releases/releases/download/server-2026.12.25.2/SHA256SUMS)
